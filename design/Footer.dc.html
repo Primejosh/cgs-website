@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site footer</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{margin:0}
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif">
+<section style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="flex: 1 1 480px; min-width: 0"><h2 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: clamp(26px, 3vw, 36px); font-weight: 800">Ready to own an affordable, quality home?</h2><p style="margin: 0; color: #24321A">Talk to our team about available homes and flexible payment plans.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="Contact.dc.html" style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #FFFFFF; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none">Book a consultation</a><a href="tel:+2348034585387" style="border: 1.5px solid #0B1B33; color: #0B1B33; padding: 14px 26px; border-radius: 999px; font-weight: 700; text-decoration: none">Call +234 803 458 5387</a></div>
+</div>
+</section>
+<footer style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #C2CEDC">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
+<div style="flex: 1 1 260px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/9d1fd2304f8ae41e5193a42ed9c84f64" alt="Century Global Synergy logo" style="height: 34px; width: auto"><span style="font-family: Archivo, sans-serif; font-weight: 800; color: #FFFFFF; line-height: 1.05; font-size: 17px">Century Global<br>Synergy</span></div>
+<p style="margin: 18px 0 0; line-height: 1.65; max-width: 300px">Providing affordable housing in Nigeria since 2017.<br>RC 1425824 · Corporate Affairs Commission</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0 0 4px; font-weight: 700; color: #FFFFFF">Services</p><a href="ServiceHousing.dc.html" style="color: #C2CEDC; text-decoration: none">Affordable housing</a><a href="Services.dc.html#smart-homes" style="color: #C2CEDC; text-decoration: none">Smart homes</a><a href="ServiceRealEstate.dc.html" style="color: #C2CEDC; text-decoration: none">Real estate and sales</a><a href="ServiceConstruction.dc.html" style="color: #C2CEDC; text-decoration: none">Construction</a><a href="ServiceConsultancy.dc.html" style="color: #C2CEDC; text-decoration: none">Consultancy and partnerships</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0 0 4px; font-weight: 700; color: #FFFFFF">Company</p><a href="About.dc.html" style="color: #C2CEDC; text-decoration: none">About us</a><a href="HowWeWork.dc.html" style="color: #C2CEDC; text-decoration: none">How we work</a><a href="Ventures.dc.html" style="color: #C2CEDC; text-decoration: none">Group ventures</a><a href="News.dc.html" style="color: #C2CEDC; text-decoration: none">News</a><a href="Careers.dc.html" style="color: #C2CEDC; text-decoration: none">Careers</a><a href="FAQ.dc.html" style="color: #C2CEDC; text-decoration: none">FAQ</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 260px"><p style="margin: 0 0 4px; font-weight: 700; color: #FFFFFF">Contact</p><span style="line-height: 1.55">No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna State, Nigeria</span><a href="tel:+2348034585387" style="color: #C2CEDC; text-decoration: none">+234 803 458 5387</a><a href="mailto:info@cgsnigeria.com" style="color: #C2CEDC; text-decoration: none">info@cgsnigeria.com</a><a href="http://www.cgsnigeria.com" style="color: #C2CEDC; text-decoration: none">www.cgsnigeria.com</a></div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 28px; border-top: 1px solid #22344F; font-size: 14px; color: #93A3B8">© 2026 Century Global Synergy Pvt Ltd Nigeria · RC 1425824. All rights reserved.</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":520}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

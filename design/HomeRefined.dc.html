@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Century Global Synergy home refined</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#005A8C}a:hover{color:#0B1B33}
+h1,h2,h3{font-family:Archivo,sans-serif}
+@keyframes cgs-ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details[open] .cgs-plus{transform:rotate(45deg)}
+
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+
+.rf-glass{background:rgba(255,255,255,.10);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22)}
+.rf-nav a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;transition:background .25s}
+.rf-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.rf-tile{position:relative;display:block;overflow:hidden;border-radius:28px;text-decoration:none;color:#fff;min-height:260px}
+.rf-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rf-tile .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,15,32,.1) 0%,rgba(6,15,32,.55) 45%,rgba(6,15,32,.92) 100%)}
+.rf-tile .tx{position:absolute;left:28px;right:28px;bottom:26px}
+.rf-tile:hover img{scale:1.05}
+.rf-step{flex:1 1 220px;min-width:0;position:relative;padding-top:44px}
+.rf-step::before{content:"";position:absolute;top:13px;left:0;right:-24px;height:2px;background:linear-gradient(90deg,#BCD700,rgba(188,215,0,.15))}
+.rf-step:last-child::before{right:0;background:linear-gradient(90deg,#BCD700,#BCD700)}
+.rf-dot{position:absolute;top:4px;left:0;width:20px;height:20px;border-radius:50%;background:#BCD700;box-shadow:0 0 0 6px rgba(188,215,0,.22)}
+@media (prefers-reduced-motion: no-preference){@keyframes rf-pulse{0%,100%{box-shadow:0 0 0 6px rgba(188,215,0,.22)}50%{box-shadow:0 0 0 12px rgba(188,215,0,.06)}}.rf-dot{animation:rf-pulse 3s ease-in-out infinite}}
+
+.rf-split{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 24px;border-radius:999px;background:linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%);color:#0B1B33;font-weight:700;font-size:15px;text-decoration:none;box-shadow:inset 0 0 0 2px rgba(11,27,51,.08)}
+.rf-split .rf-arr{width:42px;height:42px;border-radius:50%;background:#0B1B33;color:#D9EE4A;display:flex;align-items:center;justify-content:center;transition:rotate .35s,translate .35s}
+.rf-split:hover{color:#0B1B33}.rf-split:hover .rf-arr{translate:3px 0}
+.rf-split-dark{background:linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%);color:#fff}.rf-split-dark:hover{color:#fff}
+.rf-split-dark .rf-arr{background:linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%);color:#0B1B33}
+.rf-chip{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:7px 14px 7px 10px;border-radius:999px;background:#FFFFFF;border:1px solid #DDE4EC;color:#0B1B33;font-weight:600;font-size:13px;letter-spacing:.02em;box-shadow:0 6px 18px rgba(11,27,51,.05)}
+.rf-chip::before{content:"✱";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%);color:#0B1B33;font-size:11px}
+.rf-chip-dark{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff;box-shadow:none}
+.rf-feat{position:relative;border-radius:30px;padding:40px 34px 34px;min-height:300px;display:flex;flex-direction:column;overflow:visible}
+.rf-feat .ic{width:62px;height:62px;border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:34px}
+.rf-feat h3{margin:0 0 12px;font-size:24px;line-height:1.15;font-weight:800}
+.rf-feat p{margin:0;line-height:1.65;font-size:15px}
+.rf-notch{position:absolute;left:0;bottom:-1px;padding:14px 18px 0 0;border-top-right-radius:26px}
+.rf-notch a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none}
+.rf-ring{position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:34px solid rgba(255,255,255,.22);pointer-events:none}
+.rf-card{background:#FFFFFF;border-radius:28px;padding:30px;box-shadow:0 20px 50px rgba(11,27,51,.07)}
+.rf-tag{display:inline-block;padding:6px 11px;border-radius:999px;border:1px solid #DDE4EC;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0B1B33;background:#F6F8EF}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF; overflow-x: hidden">
+
+<section id="top" style="position: relative; min-height: 860px; display: flex; flex-direction: column; color: #FFFFFF; overflow: hidden">
+<img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="Modern family home lit up at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,14,30,.55) 0%, rgba(5,14,30,.15) 35%, rgba(5,14,30,.85) 100%), linear-gradient(90deg, rgba(5,14,30,.6) 0%, rgba(5,14,30,0) 60%)"></div>
+<header style="position: relative; max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; width: 100%; box-sizing: border-box; padding-top: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><img src="/_blob/9d1fd2304f8ae41e5193a42ed9c84f64" alt="Century Global Synergy logo" style="height: 36px; width: auto"><span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 17px; line-height: 1.05">Century Global<br>Synergy</span></a>
+<nav aria-label="Main" class="rf-nav rf-glass" style="display: flex; flex-wrap: wrap; gap: 2px; padding: 6px 10px; border-radius: 999px; font-size: 15px; font-weight: 500"><a href="Main.dc.html" style="background: rgba(255,255,255,.16)">Home</a><a href="About.dc.html">About</a><a href="Services.dc.html">Services</a><a href="News.dc.html">News</a><a href="Contact.dc.html">Contact</a></nav>
+<a href="Contact.dc.html" class="rf-split">Book a consultation<span class="rf-arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5M13 17l5-5-5-5"/></svg></span></a>
+</header>
+<div style="position: relative; flex: 1; max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px; padding-bottom: 72px">
+<div style="flex: 1 1 560px; min-width: 0; max-width: 760px">
+<p class="rf-chip rf-chip-dark rf-glass" style="margin: 0 0 24px; font-size: 14px">Kaduna, Nigeria · Since 2017 · RC 1425824</p>
+<h1 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(44px, 6.6vw, 92px); line-height: 0.98; letter-spacing: -0.03em; font-weight: 800">Affordable, quality homes for <span style="color: #D9EE4A">every Nigerian family.</span></h1>
+<p style="margin: 26px 0 0; max-width: 540px; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,.86)">We develop affordable, quality homes for Nigerian families, workers and communities, with flexible payment plans and trusted delivery.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 36px"><a href="Contact.dc.html" class="rf-split">Find your home<span class="rf-arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5M13 17l5-5-5-5"/></svg></span></a><a href="tel:+2348034585387" style="display: inline-flex; align-items: center; gap: 14px; color: #FFFFFF; text-decoration: none"><span style="width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></span><span><span style="display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.7)">Call us</span><span style="display: block; font-family: Archivo, sans-serif; font-weight: 700; font-size: 19px">+234 803 458 5387</span></span></a></div>
+</div>
+<div class="rf-glass" style="flex: 0 1 340px; min-width: 0; border-radius: 28px; padding: 28px; display: grid; gap: 22px">
+<div><div style="font-family: Archivo, sans-serif; font-size: 44px; font-weight: 800; line-height: 1; color: #D9EE4A">500–3,000</div><div style="margin-top: 6px; color: rgba(255,255,255,.82); font-size: 15px">Housing units in ongoing projects</div></div>
+<div style="height: 1px; background: rgba(255,255,255,.2)"></div>
+<div style="display: flex; gap: 28px"><div><div style="font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800">2017</div><div style="color: rgba(255,255,255,.75); font-size: 14px">Incorporated</div></div><div><div style="font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800">Abuja · Lagos</div><div style="color: rgba(255,255,255,.75); font-size: 14px">Ongoing projects</div></div></div>
+</div>
+</div>
+</section>
+
+<section style="background: #F6F8EF">
+<div style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 110px; padding-bottom: 120px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px; margin-bottom: 56px">
+<div><p class="rf-chip">Our approach</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33; max-width: 620px">What makes a home worth owning</h2></div>
+<p style="margin: 0; max-width: 420px; color: #4A5B70; font-size: 17px; line-height: 1.7">Affordability, quality and partnership guide every estate we plan, build and hand over.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 26px">
+<article class="rf-feat" style="background: #FFFFFF; box-shadow: 0 20px 50px rgba(11,27,51,.06)">
+<div class="ic" style="background: #F6F8EF"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A4C9A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></div>
+<h3 style="color: #0B1B33">Quality, durable homes</h3>
+<p style="color: #4A5B70">Low-cost and medium-cost houses built to last, for families, workers and communities.</p>
+<div style="height: 64px"></div>
+<div class="rf-notch" style="background: #F6F8EF"><a href="ServiceHousing.dc.html" style="background: #FFFFFF; color: #0B1B33; box-shadow: 0 6px 16px rgba(11,27,51,.08)">Explore more →</a></div>
+</article>
+<article class="rf-feat" style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); overflow: hidden">
+<span class="rf-ring"></span>
+<div class="ic" style="background: rgba(255,255,255,.45)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B1B33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg></div>
+<h3 style="color: #0B1B33">Flexible payment plans</h3>
+<p style="color: rgba(11,27,51,.78)">We agree a plan with you during design and planning, so your home fits your budget.</p>
+<div style="height: 64px"></div>
+<div class="rf-notch" style="background: #F6F8EF"><a href="HowWeWork.dc.html" style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33">Explore more →</a></div>
+</article>
+<article class="rf-feat" style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%)">
+<div class="ic" style="background: rgba(217,238,74,.12)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D9EE4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17 8.5 19.5a2 2 0 0 1-2.8-2.8L10 12.4"/><path d="m14 7 3-3 5 5-3 3"/><path d="m2 9 5-5 3 3"/><path d="m7 12 4.5-4.5a2 2 0 0 1 2.8 0l3.2 3.2a2 2 0 0 1 0 2.8L13 18a2 2 0 0 1-2.8 0"/></svg></div>
+<h3 style="color: #FFFFFF">Strong partnerships</h3>
+<p style="color: rgba(255,255,255,.75)">Cooperative housing and government and private partnerships that unlock land and funding.</p>
+<div style="height: 64px"></div>
+<div class="rf-notch" style="background: #F6F8EF"><a href="ServiceConsultancy.dc.html" style="background: #0B1B33; color: #FFFFFF">Explore more →</a></div>
+</article>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 120px; padding-bottom: 120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 56px; align-items: center">
+<div style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 18px">
+<img src="/_blob/7730e2d13380a2974e83036a580366ae" alt="Aerial view of a planned housing estate" style="grid-column: 1 / -1; width: 100%; height: 330px; object-fit: cover; border-radius: 28px">
+<div style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); border-radius: 26px; padding: 26px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px">
+<span style="width: 40px; height: 40px; border-radius: 50%; background: #0B1B33; color: #D9EE4A; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+<span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.05">500–3,000</span>
+<span style="font-size: 14px; font-weight: 600">Housing units in ongoing projects</span>
+</div>
+<img src="/_blob/6790d58b572795c836e893b284b00f0c" alt="Row of matching family homes" style="width: 100%; height: 230px; object-fit: cover; border-radius: 26px">
+</div>
+<div>
+<p class="rf-chip">Who we are</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.06; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33">Homes built through innovation, partnership and integrity.</h2>
+<p style="margin: 22px 0 0; font-size: 17px; line-height: 1.7; color: #4A5B70; max-width: 560px">Since 2017 we have planned, built and delivered affordable, durable and sustainable homes from our head office in Kaduna, serving families, workers and communities across Nigeria.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; margin-top: 30px">
+<a href="About.dc.html" class="rf-split">More about us<span class="rf-arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5M13 17l5-5-5-5"/></svg></span></a>
+<div style="display: flex; align-items: center; gap: 12px"><img src="/_blob/ec18a6117050fb808bf83e3a247b530a" alt="Lawal Beno Madaki" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #FFFFFF; box-shadow: 0 6px 16px rgba(11,27,51,.15)"><div><div style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 17px">Lawal Beno Madaki</div><div style="color: #4A5B70; font-size: 13px">MD/CEO, Century Global Synergy</div></div></div>
+</div>
+<div style="display: grid; grid-template-columns: 1fr 1.35fr; gap: 18px; margin-top: 36px">
+<div class="rf-card" style="background: #F6F8EF; box-shadow: none">
+<div style="color: #4A5B70; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase">Registered with CAC</div>
+<div style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 34px; margin-top: 12px; color: #0B1B33">RC 1425824</div>
+<div style="color: #4A5B70; font-size: 14px; margin-top: 6px">Incorporated 5 July 2017</div>
+</div>
+<div class="rf-card" style="background: #F6F8EF; box-shadow: none">
+<div style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 18px; margin-bottom: 14px">Our expertise</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="rf-tag" style="background: #FFFFFF">Housing</span><span class="rf-tag" style="background: #FFFFFF">Smart homes</span><span class="rf-tag" style="background: #FFFFFF">Real estate</span><span class="rf-tag" style="background: #FFFFFF">Construction</span><span class="rf-tag" style="background: #FFFFFF">Consultancy</span><span class="rf-tag" style="background: #FFFFFF">Partnerships</span></div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="services" style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 120px; padding-bottom: 120px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<div><p class="rf-chip rf-chip-dark">What we do</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #FFFFFF; max-width: 640px">Everything it takes to deliver a home</h2></div>
+<a href="Services.dc.html" class="rf-glass" style="color: #FFFFFF; padding: 15px 26px; border-radius: 999px; font-weight: 600; text-decoration: none">All services →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); grid-auto-rows: minmax(270px, auto); gap: 20px">
+<a class="rf-tile" href="ServiceHousing.dc.html" style="grid-row: span 2; min-height: 560px"><img src="/_blob/7730e2d13380a2974e83036a580366ae" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 32px; line-height: 1.1; margin-bottom: 10px">Affordable housing development</span><span style="display: block; color: rgba(255,255,255,.82); line-height: 1.55; font-size: 15px; max-width: 460px">Planning, building and delivering low-cost and medium-cost houses for Nigerian families, workers and communities.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #D9EE4A; font-weight: 600; font-size: 14px">Explore service →</span></span></a><a class="rf-tile" href="ServiceRealEstate.dc.html" style=""><img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 23px; line-height: 1.1; margin-bottom: 10px">Real estate development and sales</span><span style="display: block; color: rgba(255,255,255,.82); line-height: 1.55; font-size: 15px; max-width: 460px">Land, houses and estates for sale, with flexible payment plans.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #D9EE4A; font-weight: 600; font-size: 14px">Explore service →</span></span></a><a class="rf-tile" href="ServiceConsultancy.dc.html" style=""><img src="/_blob/6790d58b572795c836e893b284b00f0c" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 23px; line-height: 1.1; margin-bottom: 10px">Property consultancy and partnerships</span><span style="display: block; color: rgba(255,255,255,.82); line-height: 1.55; font-size: 15px; max-width: 460px">Housing schemes, cooperative housing, and government and private partnerships.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #D9EE4A; font-weight: 600; font-size: 14px">Explore service →</span></span></a><a class="rf-tile" href="ServiceConstruction.dc.html" style=""><img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="" style="object-position:center 40%"><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 23px; line-height: 1.1; margin-bottom: 10px">Construction and project management</span><span style="display: block; color: rgba(255,255,255,.82); line-height: 1.55; font-size: 15px; max-width: 460px">Building construction, renovation and infrastructure.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #D9EE4A; font-weight: 600; font-size: 14px">Explore service →</span></span></a><a class="rf-tile" href="Services.dc.html#smart-homes" style=""><img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt="" style="object-position: center 30%"><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 23px; line-height: 1.1; margin-bottom: 10px">Smart homes</span><span style="display: block; color: rgba(255,255,255,.82); line-height: 1.55; font-size: 15px; max-width: 460px">Modern homes designed with smart, secure technology built in.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #D9EE4A; font-weight: 600; font-size: 14px">Explore service →</span></span></a>
+</div>
+
+</div>
+</section>
+
+<section id="process" style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 120px; padding-bottom: 112px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 64px">
+<div><p class="rf-chip">How we work</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33; max-width: 620px">From first meeting to your front door</h2></div>
+<p style="margin: 0; max-width: 400px; color: #4A5B70; line-height: 1.7; font-size: 17px">A clear, four-step process so you always know where your home stands. <a href="HowWeWork.dc.html" style="font-weight: 600">See payment plans →</a></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
+<div class="rf-step"><span class="rf-dot" style="animation-delay: 0.0s"></span><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 800">Consult</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6; font-size: 16px">We understand your needs and budget.</p></div><div class="rf-step"><span class="rf-dot" style="animation-delay: -0.7s"></span><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 800">Design and plan</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6; font-size: 16px">Land, design, approvals and your payment plan.</p></div><div class="rf-step"><span class="rf-dot" style="animation-delay: -1.4s"></span><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 800">Build</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6; font-size: 16px">Quality construction and on-time delivery.</p></div><div class="rf-step"><span class="rf-dot" style="animation-delay: -2.0999999999999996s"></span><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 800">Handover and support</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6; font-size: 16px">Keys, documents and after-sales support.</p></div>
+</div>
+</section>
+
+<section style="position: relative; color: #FFFFFF; overflow: hidden">
+<img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(120deg, rgba(7,47,102,.94) 0%, rgba(10,76,154,.86) 55%, rgba(6,15,32,.7) 100%)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 128px; padding-bottom: 128px">
+<p style="margin: 0 0 18px; color: #D9EE4A; font-weight: 600; font-size: 15px">Our vision</p>
+<p style="margin: 0; max-width: 980px; font-family: Archivo, sans-serif; font-size: clamp(30px, 3.8vw, 50px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 800">“To be Nigeria’s most trusted builder of affordable homes, where every family, worker and community can own a quality place to call home.”</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; margin-top: 64px">
+<div class="rf-glass" style="border-radius: 28px; padding: 34px"><h3 style="margin: 0 0 12px; font-size: 22px; color: #D9EE4A">Our mission</h3><p style="margin: 0; line-height: 1.7; color: rgba(255,255,255,.9); font-size: 17px">To design and deliver affordable, durable and sustainable homes for Nigerians by combining smart innovation, strong partnerships and uncompromising integrity, from the first consultation to the day we hand over the keys.</p></div>
+<div class="rf-glass" style="border-radius: 28px; padding: 34px"><h3 style="margin: 0 0 16px; font-size: 22px; color: #D9EE4A">Our values</h3><div style="display: flex; flex-wrap: wrap; gap: 10px"><span title="Homes and payment plans within reach of everyday Nigerians." style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px">Affordability</span><span title="Sound materials and building we stand behind." style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px">Quality</span><span title="Honest dealings, clear terms and promises kept." style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px">Integrity</span><span title="Working hand in hand with partners, government and communities." style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px">Synergy</span><span title="Building neighbourhoods that lift lives, not just houses." style="background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px">Community impact</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="team" style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 120px; padding-bottom: 104px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<div><p class="rf-chip">Our team</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33; max-width: 720px">The people behind every home</h2></div>
+<a href="About.dc.html#team" style="border: 1.5px solid #0B1B33; color: #0B1B33; padding: 14px 26px; border-radius: 999px; font-weight: 600; text-decoration: none">Meet the full team</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 20px">
+<article style="position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; background: #E6EEF8"><img src="/_blob/ec18a6117050fb808bf83e3a247b530a" alt="Portrait of Lawal Beno Madaki" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top"><span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,15,32,0) 50%, rgba(6,15,32,.85) 100%)"></span><div style="position: absolute; left: 20px; right: 20px; bottom: 20px; color: #FFFFFF"><span style="display: inline-block; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 10px">MD/CEO</span><h3 style="margin: 0; font-size: 20px; font-weight: 800">Lawal Beno Madaki</h3></div></article><article style="position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; background: #E6EEF8"><img src="/_blob/30c2efcd77af7b959ade0344c755232f" alt="Portrait of Hajiya Fati Bello Abdullahi" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top"><span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,15,32,0) 50%, rgba(6,15,32,.85) 100%)"></span><div style="position: absolute; left: 20px; right: 20px; bottom: 20px; color: #FFFFFF"><span style="display: inline-block; background: rgba(6,15,32,.7); color: #FFFFFF; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 10px">Company Secretary</span><h3 style="margin: 0; font-size: 20px; font-weight: 800">Hajiya Fati Bello Abdullahi</h3></div></article><article style="position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; background: #E6EEF8"><img src="/_blob/2b464bbd747e0cff6dfd7bc500b431ba" alt="Portrait of Achemu Achimugu Charles" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top"><span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,15,32,0) 50%, rgba(6,15,32,.85) 100%)"></span><div style="position: absolute; left: 20px; right: 20px; bottom: 20px; color: #FFFFFF"><span style="display: inline-block; background: rgba(6,15,32,.7); color: #FFFFFF; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 10px">GM Finance</span><h3 style="margin: 0; font-size: 20px; font-weight: 800">Achemu Achimugu Charles</h3></div></article><article style="position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; background: #E6EEF8"><img src="/_blob/6c0d796eb4a75a39ac0965fc46a306ba" alt="Portrait of Ahmed A. Salihu" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top"><span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,15,32,0) 50%, rgba(6,15,32,.85) 100%)"></span><div style="position: absolute; left: 20px; right: 20px; bottom: 20px; color: #FFFFFF"><span style="display: inline-block; background: rgba(6,15,32,.7); color: #FFFFFF; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 10px">GM Operations</span><h3 style="margin: 0; font-size: 20px; font-weight: 800">Ahmed A. Salihu</h3></div></article>
+</div>
+</section>
+
+<section id="ventures" style="background: #F4F7FA">
+<div style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 112px; padding-bottom: 112px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 44px">
+<div><p class="rf-chip">Group ventures</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33; max-width: 720px">Beyond housing</h2></div>
+<p style="margin: 0; max-width: 440px; color: #4A5B70; line-height: 1.7; font-size: 17px">The wider Century Global Synergy group also looks to aviation, telecoms, renewable energy and agriculture.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px">
+<a class="rf-tile" href="Ventures.dc.html" style="min-height: 340px"><img src="/_blob/25bf73f42ebf00cfc2c229ed0c6bf444" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Airline</span><span style="display: block; margin-top: 8px; color: #D9EE4A; font-weight: 600; font-size: 14px">Learn more →</span></span></a><a class="rf-tile" href="Ventures.dc.html" style="min-height: 340px"><img src="/_blob/c2e9ed28e8bc3e1bd3a38c1b5df72b05" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Fibre</span><span style="display: block; margin-top: 8px; color: #D9EE4A; font-weight: 600; font-size: 14px">Learn more →</span></span></a><a class="rf-tile" href="Ventures.dc.html" style="min-height: 340px"><img src="/_blob/83b388a52e750f356c5d789e12b607bc" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Renewable energy</span><span style="display: block; margin-top: 8px; color: #D9EE4A; font-weight: 600; font-size: 14px">Learn more →</span></span></a><a class="rf-tile" href="Ventures.dc.html" style="min-height: 340px"><img src="/_blob/85c1bf59655194ba695ea9b1dd269155" alt=""><span class="sh"></span><span class="tx"><span style="display: block; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px">Fertiliser</span><span style="display: block; margin-top: 8px; color: #D9EE4A; font-weight: 600; font-size: 14px">Learn more →</span></span></a>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 120px; padding-bottom: 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px">
+<div><p class="rf-chip">FAQ</p><h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #0B1B33; max-width: 720px">Questions, answered</h2><p style="margin: 24px 0 0; color: #4A5B70; line-height: 1.7; font-size: 17px">Can’t find what you need? <a href="Contact.dc.html" style="font-weight: 600">Contact our team</a> or <a href="FAQ.dc.html" style="font-weight: 600">see all questions</a>.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<details open style="background: #F4F7FA; border-radius: 22px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 700; font-size: 17px">What does Century Global Synergy do?<span class="cgs-plus" aria-hidden="true" style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); display: flex; align-items: center; justify-content: center; font-weight: 800; transition: transform .3s">+</span></summary><p style="margin: 14px 0 0; color: #4A5B70; line-height: 1.7">We develop affordable, quality homes. Our services cover affordable housing development, real estate development and sales, smart homes, construction and project management, and property consultancy and partnerships.</p></details><details style="background: #F4F7FA; border-radius: 22px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 700; font-size: 17px">Where are you based, and where do you build?<span class="cgs-plus" aria-hidden="true" style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); display: flex; align-items: center; justify-content: center; font-weight: 800; transition: transform .3s">+</span></summary><p style="margin: 14px 0 0; color: #4A5B70; line-height: 1.7">Our head office is at No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna. We have ongoing projects in Abuja (FCT) and Lagos State, with nationwide expansion planned for 2027.</p></details><details style="background: #F4F7FA; border-radius: 22px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 700; font-size: 17px">Do you offer payment plans?<span class="cgs-plus" aria-hidden="true" style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); display: flex; align-items: center; justify-content: center; font-weight: 800; transition: transform .3s">+</span></summary><p style="margin: 14px 0 0; color: #4A5B70; line-height: 1.7">Yes. We agree a payment plan with you during the Design and plan step, so your home fits your budget.</p></details>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; padding-top: 24px; padding-bottom: 120px">
+<div style="position: relative; border-radius: 36px; overflow: hidden; color: #FFFFFF; min-height: 380px; display: flex; align-items: center">
+<img src="/_blob/7730e2d13380a2974e83036a580366ae" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(100deg, rgba(7,47,102,.96) 0%, rgba(10,76,154,.85) 50%, rgba(10,76,154,.35) 100%)"></div>
+<div style="position: relative; padding: 64px; max-width: 720px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; color: #FFFFFF; max-width: 720px">Let’s find your new home</h2>
+<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">Call +234 803 458 5387 or email info@cgsnigeria.com. Landowners, investors and employers: let’s build affordable homes together.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; align-items: center"><a href="Contact.dc.html" class="rf-split">Book a consultation<span class="rf-arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5M13 17l5-5-5-5"/></svg></span></a><a href="ServiceConsultancy.dc.html" class="rf-glass" style="color: #FFFFFF; padding: 17px 30px; border-radius: 999px; font-weight: 600; text-decoration: none">Explore partnerships</a></div>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8455}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

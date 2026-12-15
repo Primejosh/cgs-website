@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How we work and payment plans</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#005A8C}a:hover{color:#0B1B33}
+h1,h2,h3{font-family:Archivo,sans-serif}
+
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF">
+<dc-import name="Header" active="process" hint-size="100%,76px"></dc-import>
+<dc-import name="PageHero" title="How we work and payment plans" crumb="How we work" subtitle="A clear four-step process, and payment plans that fit real budgets." image="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" hint-size="100%,380px"></dc-import>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="text-align: center; margin-bottom: 56px"><p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">Our process</p><h2 style="margin: 0 auto; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 800; max-width: 640px">From first meeting to your front door</h2></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border: 1px solid #DDE4EC; border-radius: 20px; padding: 28px 32px"><div style="flex: none; width: 64px; height: 64px; border-radius: 999px; border: 2px solid #0A4C9A; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px; color: #0A4C9A">1</div><div style="flex: 1 1 200px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 24px">Consult</h3><p style="margin: 0; color: #4A5B70">Understand client need and budget.</p></div><p style="flex: 2 1 360px; min-width: 0; margin: 0; color: #4A5B70; line-height: 1.65">We meet in person or by phone to learn what you need, where you want to live and what you can comfortably afford.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border: 1px solid #DDE4EC; border-radius: 20px; padding: 28px 32px"><div style="flex: none; width: 64px; height: 64px; border-radius: 999px; border: 2px solid #0A4C9A; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px; color: #0A4C9A">2</div><div style="flex: 1 1 200px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 24px">Design and plan</h3><p style="margin: 0; color: #4A5B70">Land, design, approvals, payment plan.</p></div><p style="flex: 2 1 360px; min-width: 0; margin: 0; color: #4A5B70; line-height: 1.65">Our surveyors and project team secure the land, prepare the design, get approvals and agree a payment plan with you.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border: 1px solid #DDE4EC; border-radius: 20px; padding: 28px 32px"><div style="flex: none; width: 64px; height: 64px; border-radius: 999px; border: 2px solid #0A4C9A; display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px; color: #0A4C9A">3</div><div style="flex: 1 1 200px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 24px">Build</h3><p style="margin: 0; color: #4A5B70">Quality construction, on-time delivery.</p></div><p style="flex: 2 1 360px; min-width: 0; margin: 0; color: #4A5B70; line-height: 1.65">Our project managers run the site and keep you updated as your home goes up.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); border-radius: 20px; padding: 28px 32px"><div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); display: flex; align-items: center; justify-content: center; font-family: Archivo, sans-serif; font-weight: 800; font-size: 24px; color: #FFFFFF">4</div><div style="flex: 1 1 200px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 24px">Handover and support</h3><p style="margin: 0; color: #24321A">Keys, documents, after-sales support.</p></div><p style="flex: 2 1 360px; min-width: 0; margin: 0; color: #24321A; line-height: 1.65">You receive your keys and documents, and our team stays on hand after you move in.</p></div>
+</div>
+</section>
+
+<section id="plans" style="background: #F4F7FA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="text-align: center; margin-bottom: 48px"><p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">Payment plans</p><h2 style="margin: 0 auto 14px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 800; max-width: 640px">Affordable prices, flexible ways to pay</h2><p style="margin: 0 auto; color: #4A5B70; max-width: 560px; line-height: 1.65">Choose the plan that suits you. Exact terms are agreed during the Design and plan step.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px; align-items: stretch">
+<div style="background: #FFFFFF; border: 1px solid #DDE4EC; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-size: 22px">Outright purchase</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6">Pay in full and take ownership at handover.</p><div style="font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800; color: #0A4C9A">[Discount]%</div><p style="margin: 0; font-size: 14px; color: #4A5B70">[Add any outright-payment discount]</p><a href="Contact.dc.html" style="margin-top: auto; align-self: flex-start; border: 1.5px solid #0B1B33; color: #0B1B33; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none">Ask about this plan</a></div>
+<div style="background: linear-gradient(135deg, #0D5BB5 0%, #0A4C9A 45%, #072F66 100%); color: #FFFFFF; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px; position: relative"><span style="position: absolute; top: -14px; left: 32px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">Most flexible</span><h3 style="margin: 0; font-size: 22px">Instalment plan</h3><p style="margin: 0; color: #E3ECF7; line-height: 1.6">Pay a deposit, then spread the balance over an agreed period.</p><div style="font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800; color: #D9EE4A">[00]% deposit</div><p style="margin: 0; font-size: 14px; color: #E3ECF7">Balance over [00] months</p><a href="Contact.dc.html" style="margin-top: auto; align-self: flex-start; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none">Ask about this plan</a></div>
+<div style="background: #FFFFFF; border: 1px solid #DDE4EC; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-size: 22px">Cooperative and employer schemes</h3><p style="margin: 0; color: #4A5B70; line-height: 1.6">Housing for members of cooperatives and staff of partner organisations.</p><div style="font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800; color: #0A4C9A">[Terms]</div><p style="margin: 0; font-size: 14px; color: #4A5B70">[Add how group schemes work]</p><a href="ServiceConsultancy.dc.html" style="margin-top: auto; align-self: flex-start; border: 1.5px solid #0B1B33; color: #0B1B33; padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none">Partnerships</a></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<img src="/_blob/6790d58b572795c836e893b284b00f0c" alt="Row of family homes" style="flex: 1 1 420px; min-width: 0; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 22px">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">At handover</p>
+<h2 style="margin: 0 0 24px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; font-weight: 800">What you receive</h2>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px; align-items: center; background: #F4F7FA; border-radius: 14px; padding: 16px 18px"><span style="flex: none; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><span style="font-weight: 600">Your keys</span></div>
+<div style="display: flex; gap: 14px; align-items: center; background: #F4F7FA; border-radius: 14px; padding: 16px 18px"><span style="flex: none; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><span style="font-weight: 600">Property documents</span></div>
+<div style="display: flex; gap: 14px; align-items: center; background: #F4F7FA; border-radius: 14px; padding: 16px 18px"><span style="flex: none; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><span style="font-weight: 600">After-sales support</span></div>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3444}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Group ventures</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#005A8C}a:hover{color:#0B1B33}
+h1,h2,h3{font-family:Archivo,sans-serif}
+
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF">
+<dc-import name="Header" active="ventures" hint-size="100%,76px"></dc-import>
+<dc-import name="PageHero" title="Beyond housing" crumb="Group ventures" subtitle="Alongside housing, the wider Century Global Synergy group looks to aviation, telecoms, renewable energy and agriculture." image="/_blob/83b388a52e750f356c5d789e12b607bc" hint-size="100%,380px"></dc-import>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 24px">
+
+<article style="display: flex; flex-wrap: wrap; border: 1px solid #DDE4EC; border-radius: 24px; overflow: hidden">
+<img src="/_blob/25bf73f42ebf00cfc2c229ed0c6bf444" alt="Passenger jet in flight" style="flex: 1 1 420px; min-width: 0; height: 340px; object-fit: cover; display: block">
+<div style="flex: 1 1 420px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 14px; justify-content: center"><span style="align-self: flex-start; background: #E6EEF8; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">[Status]</span><h2 style="margin: 0; font-size: 32px; font-weight: 800">Airline</h2><p style="margin: 0; color: #4A5B70; line-height: 1.7">[Describe the group's aviation plans: routes, partners and timeline.]</p></div>
+</article>
+
+<article style="display: flex; flex-wrap: wrap-reverse; border: 1px solid #DDE4EC; border-radius: 24px; overflow: hidden">
+<div style="flex: 1 1 420px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 14px; justify-content: center"><span style="align-self: flex-start; background: #E6EEF8; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">[Status]</span><h2 style="margin: 0; font-size: 32px; font-weight: 800">Fibre (telecom)</h2><p style="margin: 0; color: #4A5B70; line-height: 1.7">[Describe the fibre broadband plans: coverage areas, partners and timeline.]</p></div>
+<img src="/_blob/c2e9ed28e8bc3e1bd3a38c1b5df72b05" alt="Glowing fibre-optic strands" style="flex: 1 1 420px; min-width: 0; height: 340px; object-fit: cover; display: block">
+</article>
+
+<article style="display: flex; flex-wrap: wrap; border: 1px solid #DDE4EC; border-radius: 24px; overflow: hidden">
+<img src="/_blob/1081e675031c49bbc73813d9697f0b39" alt="Wind turbines and solar panels across farmland" style="flex: 1 1 420px; min-width: 0; height: 340px; object-fit: cover; display: block">
+<div style="flex: 1 1 420px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 14px; justify-content: center"><span style="align-self: flex-start; background: #E6EEF8; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">[Status]</span><h2 style="margin: 0; font-size: 32px; font-weight: 800">Renewable energy</h2><p style="margin: 0; color: #4A5B70; line-height: 1.7">[Describe the solar and clean power plans, including power for the group's housing estates.]</p></div>
+</article>
+
+<article style="display: flex; flex-wrap: wrap-reverse; border: 1px solid #DDE4EC; border-radius: 24px; overflow: hidden">
+<div style="flex: 1 1 420px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 14px; justify-content: center"><span style="align-self: flex-start; background: #E6EEF8; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">[Status]</span><h2 style="margin: 0; font-size: 32px; font-weight: 800">Fertiliser</h2><p style="margin: 0; color: #4A5B70; line-height: 1.7">[Describe the fertiliser business: products, farmers served and locations.]</p></div>
+<img src="/_blob/79736d8150dfeb19da08e7a6e97d7e5b" alt="Tractor spreading fertiliser across a field" style="flex: 1 1 420px; min-width: 0; height: 340px; object-fit: cover; display: block">
+</article>
+</section>
+
+<section style="background: linear-gradient(135deg, #0D5BB5 0%, #0A4C9A 45%, #072F66 100%); color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0 0 10px; font-size: clamp(26px, 3vw, 36px); font-weight: 800">Interested in partnering on a venture?</h2><p style="margin: 0; color: #E3ECF7">Talk to us about investment and partnership opportunities across the group.</p></div>
+<a href="Contact.dc.html" style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none">Contact the group</a>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2874}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

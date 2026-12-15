@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About us</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#005A8C}a:hover{color:#0B1B33}
+h1,h2,h3{font-family:Archivo,sans-serif}
+
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF">
+<dc-import name="Header" active="about" hint-size="100%,76px"></dc-import>
+<dc-import name="PageHero" title="Building affordable homes for Nigerian families since 2017" crumb="About us" subtitle="We develop affordable, quality homes for Nigerian families, workers and communities." image="/_blob/7730e2d13380a2974e83036a580366ae" hint-size="100%,380px"></dc-import>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">Who we are</p>
+<h2 style="margin: 0 0 18px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 800">A registered Nigerian housing company, headquartered in Kaduna</h2>
+<p style="margin: 0 0 16px; color: #4A5B70; line-height: 1.75">Century Global Synergy Pvt Ltd Nigeria develops affordable, quality homes for Nigerian families, workers and communities. From our head office in Kaduna, we serve clients across Nigeria.</p>
+<p style="margin: 0; color: #4A5B70; line-height: 1.75">[YOUR STORY: how the company started, the first project, and what drives the team today. Two or three sentences.]</p>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; border: 1px solid #DDE4EC; border-radius: 20px; overflow: hidden">
+<div style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #FFFFFF; padding: 18px 24px; font-family: Archivo, sans-serif; font-weight: 800; font-size: 18px">Company facts</div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); font-size: 15px">
+<div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; color: #4A5B70">Legal name</div><div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; font-weight: 600">Century Global Synergy Pvt Ltd Nigeria</div>
+<div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; color: #4A5B70">Registration</div><div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; font-weight: 600">RC 1425824, Corporate Affairs Commission (CAC)</div>
+<div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; color: #4A5B70">Incorporated</div><div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; font-weight: 600">5th July 2017</div>
+<div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; color: #4A5B70">Head office</div><div style="padding: 16px 24px; border-bottom: 1px solid #DDE4EC; font-weight: 600">No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna State</div>
+<div style="padding: 16px 24px; color: #4A5B70">Sector</div><div style="padding: 16px 24px; font-weight: 600">Affordable housing / real estate development</div>
+</div>
+</div>
+</section>
+
+<section style="background: linear-gradient(135deg, #0D5BB5 0%, #0A4C9A 45%, #072F66 100%); color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
+<div style="max-width: 900px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 14px; color: #D9EE4A; font-weight: 700; font-size: 14px">Our vision</p>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(24px, 3vw, 36px); line-height: 1.3; font-weight: 800">“To be Nigeria’s most trusted builder of affordable homes, where every family, worker and community can own a quality place to call home.”</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 56px">
+<div style="flex: 1 1 360px; min-width: 0; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px; color: #D9EE4A">Our mission</h3><p style="margin: 0; line-height: 1.65; color: #E3ECF7">To design and deliver affordable, durable and sustainable homes for Nigerians by combining smart innovation, strong partnerships and uncompromising integrity, from the first consultation to the day we hand over the keys.</p></div>
+<div style="flex: 1 1 360px; min-width: 0; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 14px; font-size: 20px; color: #D9EE4A">Our values</h3><div style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; margin-top: 6px; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><p style="margin: 0; line-height: 1.55; color: #E3ECF7"><strong style="color: #FFFFFF">Affordability:</strong> Homes and payment plans within reach of everyday Nigerians.</p></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; margin-top: 6px; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><p style="margin: 0; line-height: 1.55; color: #E3ECF7"><strong style="color: #FFFFFF">Quality:</strong> Sound materials and building we stand behind.</p></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; margin-top: 6px; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><p style="margin: 0; line-height: 1.55; color: #E3ECF7"><strong style="color: #FFFFFF">Integrity:</strong> Honest dealings, clear terms and promises kept.</p></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; margin-top: 6px; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><p style="margin: 0; line-height: 1.55; color: #E3ECF7"><strong style="color: #FFFFFF">Synergy:</strong> Working hand in hand with partners, government and communities.</p></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; margin-top: 6px; width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%)"></span><p style="margin: 0; line-height: 1.55; color: #E3ECF7"><strong style="color: #FFFFFF">Community impact:</strong> Building neighbourhoods that lift lives, not just houses.</p></div></div></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px 40px">
+<p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">Why choose us</p>
+<h2 style="margin: 0 0 36px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 800">What you can count on</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 18px">
+<div style="background: #F4F7FA; border-radius: 18px; padding: 26px"><div style="font-family: Archivo, sans-serif; font-size: 28px; font-weight: 800; color: #0A4C9A">2017</div><h3 style="margin: 10px 0 6px; font-size: 18px">CAC registered</h3><p style="margin: 0; color: #4A5B70; font-size: 15px">RC 1425824</p></div>
+<div style="background: #F4F7FA; border-radius: 18px; padding: 26px"><div style="font-family: Archivo, sans-serif; font-size: 28px; font-weight: 800; color: #0A4C9A">Kaduna</div><h3 style="margin: 10px 0 6px; font-size: 18px">Head office</h3><p style="margin: 0; color: #4A5B70; font-size: 15px">Serving all of Nigeria</p></div>
+<div style="background: #F4F7FA; border-radius: 18px; padding: 26px"><div style="font-family: Archivo, sans-serif; font-size: 28px; font-weight: 800; color: #0A4C9A">Flexible</div><h3 style="margin: 10px 0 6px; font-size: 18px">Affordable prices</h3><p style="margin: 0; color: #4A5B70; font-size: 15px">Payment plans that fit your budget</p></div>
+<div style="background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); border-radius: 18px; padding: 26px"><div style="font-family: Archivo, sans-serif; font-size: 28px; font-weight: 800">Trusted</div><h3 style="margin: 10px 0 6px; font-size: 18px">Quality building</h3><p style="margin: 0; color: #24321A; font-size: 15px">On-time, dependable delivery</p></div>
+</div>
+</section>
+
+<section id="team" style="max-width: 1240px; margin: 0 auto; padding: 80px 24px 104px">
+<div style="text-align: center; margin-bottom: 48px"><p style="margin: 0 0 12px; color: #005A8C; font-weight: 700; font-size: 14px">Leadership team</p><h2 style="margin: 0 auto; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 800; max-width: 680px">Meet the team driving Century Global Synergy</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 20px">
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/ec18a6117050fb808bf83e3a247b530a" alt="Portrait of Lawal Beno Madaki" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">MD/CEO</span><h3 style="margin: 10px 0 6px; font-size: 18px">Lawal Beno Madaki</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Leads overall strategy, vision and growth of the company.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/30c2efcd77af7b959ade0344c755232f" alt="Portrait of Hajiya Fati Bello Abdullahi" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">Company Secretary</span><h3 style="margin: 10px 0 6px; font-size: 18px">Hajiya Fati Bello Abdullahi</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Oversees corporate governance, compliance and company records.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/2b464bbd747e0cff6dfd7bc500b431ba" alt="Portrait of Achemu Achimugu Charles" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">GM Finance</span><h3 style="margin: 10px 0 6px; font-size: 18px">Achemu Achimugu Charles</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Leads finance, budgeting and financial control for all projects.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/6c0d796eb4a75a39ac0965fc46a306ba" alt="Portrait of Ahmed A. Salihu" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">GM Operations</span><h3 style="margin: 10px 0 6px; font-size: 18px">Ahmed A. Salihu</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Leads daily operations and delivery of housing projects.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/b902c67e6a75e22d66e02438a988fe58" alt="Portrait of Mathew Peter Kogi" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">Projects Manager</span><h3 style="margin: 10px 0 6px; font-size: 18px">Mathew Peter Kogi</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Manages project planning, execution and timely delivery.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/4ee03ce54a55fe7dba2ba4b571e1cb8b" alt="Portrait of Paul Galadima" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">Technical Assistant</span><h3 style="margin: 10px 0 6px; font-size: 18px">Paul Galadima</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Supports project execution, site coordination and delivery.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/42d5b0d829307eb83f1221a601a5bbe2" alt="Portrait of Kantomah Alexander" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">Head Surveyor</span><h3 style="margin: 10px 0 6px; font-size: 18px">Kantomah Alexander</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Licensed surveyor and geoinformatics engineer. Leads surveying, land and mapping.</p></div></article>
+<article style="border: 1px solid #DDE4EC; border-radius: 18px; overflow: hidden"><img src="/_blob/5ca31b608e3181a89e4392ba2a4b3811" alt="Portrait of Bitrus Abashe" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; background: #E6EEF8"><div style="padding: 20px"><span style="display: inline-block; background: #E6EEF8; color: #0B1B33; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700">Head of Account</span><h3 style="margin: 10px 0 6px; font-size: 18px">Bitrus Abashe</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A5B70">Leads accounts, payments and financial records.</p></div></article>
+</div>
+</section>
+
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4297}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

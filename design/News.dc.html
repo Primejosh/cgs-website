@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>News</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#005A8C}a:hover{color:#0B1B33}
+h1,h2,h3{font-family:Archivo,sans-serif}
+
+/* motion */
+@keyframes cgs-up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes cgs-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@keyframes cgs-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes cgs-float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion: no-preference){
+ h1{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .1s both}
+ h1 + p, h1 ~ div{animation:cgs-up .9s cubic-bezier(.2,.7,.2,1) .3s both}
+ [style*="linear-gradient(135deg, #0D5BB5"],[style*="linear-gradient(135deg, #DDF04A"],[style*="linear-gradient(160deg, #13305A"]{background-size:220% 220% !important;animation:cgs-shift 14s ease-in-out infinite}
+ article,a,button,summary,img{transition:translate .35s,scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .35s,background-position .6s}
+ article:hover{translate:0 -6px;box-shadow:0 26px 50px rgba(11,27,51,.14)}
+ article img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+ article:hover img{scale:1.06}
+ a[style*="border-radius: 999px"]:hover,button:hover{translate:0 -2px;box-shadow:0 12px 26px rgba(10,76,154,.28);filter:brightness(1.05)}
+ details{transition:box-shadow .3s}
+ details:hover{box-shadow:0 12px 30px rgba(11,27,51,.08)}
+ img.cgs-float.cgs-float{animation:cgs-float 6s ease-in-out infinite;animation-timeline:auto}
+ @supports (animation-timeline: view()){
+  section > div > *, section > h2, section > p, article, details{animation:cgs-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  section img:not([style*="position: absolute"]){animation:cgs-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
+}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF">
+<dc-import name="Header" active="news" hint-size="100%,76px"></dc-import>
+<dc-import name="PageHero" title="News and updates" crumb="News" subtitle="Project milestones, new estates and company announcements." image="/_blob/7730e2d13380a2974e83036a580366ae" hint-size="100%,380px"></dc-import>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px 24px 40px">
+<a href="#article" style="display: flex; flex-wrap: wrap; gap: 0; border-radius: 24px; overflow: hidden; background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #FFFFFF; text-decoration: none">
+<img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt="Modern home" style="flex: 1 1 520px; min-width: 0; min-height: 320px; object-fit: cover">
+<div style="flex: 1 1 400px; min-width: 0; padding: 44px; display: flex; flex-direction: column; justify-content: center; gap: 14px"><span style="align-self: flex-start; background: linear-gradient(135deg, #DDF04A 0%, #BCD700 50%, #98B800 100%); color: #0B1B33; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700">Featured</span><h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.15; font-weight: 800">[Headline of your most important announcement]</h2><p style="margin: 0; color: #C2CEDC; line-height: 1.65">[One or two sentences summarising the story.]</p><span style="color: #C2CEDC; font-size: 14px">[Date] · [Category]</span></div>
+</a>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px">
+<button type="button" style="background: linear-gradient(160deg, #13305A 0%, #0B1B33 55%, #060F20 100%); color: #FFFFFF; border: 0; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer">All</button>
+<button type="button" style="background: #F4F7FA; color: #0B1B33; border: 1px solid #DDE4EC; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer">Projects</button>
+<button type="button" style="background: #F4F7FA; color: #0B1B33; border: 1px solid #DDE4EC; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer">Company</button>
+<button type="button" style="background: #F4F7FA; color: #0B1B33; border: 1px solid #DDE4EC; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer">Media</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 28px 24px">
+<a href="#n1" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><img src="/_blob/7730e2d13380a2974e83036a580366ae" alt="" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px"><span style="font-size: 14px; color: #4A5B70">[Date] · Projects</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: new estate launch]</h3></a>
+<a href="#n2" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; background: #D3E1E8; color: #3E5562; display: flex; align-items: center; justify-content: center; font-size: 13px">Article photo</div><span style="font-size: 14px; color: #4A5B70">[Date] · Company</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: partnership announcement]</h3></a>
+<a href="#n3" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><img src="/_blob/6790d58b572795c836e893b284b00f0c" alt="" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px"><span style="font-size: 14px; color: #4A5B70">[Date] · Projects</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: homes handed over]</h3></a>
+<a href="#n4" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; background: #D3E1E8; color: #3E5562; display: flex; align-items: center; justify-content: center; font-size: 13px">Article photo</div><span style="font-size: 14px; color: #4A5B70">[Date] · Media</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: press coverage]</h3></a>
+<a href="#n5" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px"><span style="font-size: 14px; color: #4A5B70">[Date] · Company</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: company milestone]</h3></a>
+<a href="#n6" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; background: #D3E1E8; color: #3E5562; display: flex; align-items: center; justify-content: center; font-size: 13px">Article photo</div><span style="font-size: 14px; color: #4A5B70">[Date] · Projects</span><h3 style="margin: 0; font-size: 20px; line-height: 1.3">[Headline: construction update]</h3></a>
+</div>
+<div style="text-align: center; margin-top: 44px"><button type="button" style="background: #FFFFFF; color: #0B1B33; border: 1.5px solid #0B1B33; padding: 13px 26px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer">Load more</button></div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2564}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -110,11 +110,9 @@ function netlifyForm(html) {
 }
 
 const mobileCss = `
-<style>
-html{scroll-behavior:smooth}
-img{max-width:100%}
-@media (max-width:720px){header nav{width:100%;justify-content:space-between;gap:6px 18px}}
-</style>`;
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+<link rel="stylesheet" href="/css/mobile.css">
+<script src="/js/mobile.js" defer></script>`;
 
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });

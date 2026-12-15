@@ -1,0 +1,73 @@
+/* Phone and small-tablet fixes layered on top of the design's inline styles. */
+
+/* Menu button, added to every header by /js/mobile.js */
+.m-menu-btn{display:none}
+
+@media (max-width: 760px){
+  html,body{overflow-x:hidden}
+
+  /* ---------- Header: logo + menu button, nav opens as a panel ---------- */
+  header:has(nav){flex-wrap:nowrap!important;position:relative;z-index:50}
+  header:has(nav) > div:has(nav){flex-wrap:wrap!important;padding-top:14px!important;padding-bottom:14px!important}
+  .m-menu-btn{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;margin-left:auto;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;flex:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .m-menu-btn svg{width:22px;height:22px}
+  .m-menu-btn .m-close{display:none}
+  .m-open .m-menu-btn .m-open-i{display:none}
+  .m-open .m-menu-btn .m-close{display:block}
+  header:has(nav) nav,
+  header:has(nav) > a[href*="contact"],
+  header:has(nav) > div > a[href*="contact"]:last-child{display:none!important}
+  .m-open nav{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;width:100%!important;order:5;gap:2px!important;padding:10px!important;margin-top:6px;border-radius:18px!important;background:rgba(6,15,32,.92)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .m-open nav a{display:block!important;padding:13px 14px!important;border-radius:12px!important;border-bottom:0!important;font-size:17px!important}
+  header.m-open > a[href*="contact"],
+  header.m-open > div > a[href*="contact"]:last-child{display:flex!important;justify-content:center;width:100%;order:6;margin-top:4px;box-sizing:border-box}
+  header.m-open{flex-wrap:wrap!important;padding-bottom:16px!important}
+
+  /* ---------- Spacing ---------- */
+  section h2{font-size:clamp(28px,8vw,36px)!important}
+  .m-tight{padding-top:60px!important}
+  .m-tight-b{padding-bottom:60px!important}
+
+  /* Home hero: don't force a tall empty box */
+  section#top{min-height:0!important}
+
+  /* ---------- Grids that never collapsed ---------- */
+  [style*="grid-template-columns: 1fr 1.35fr"],
+  [style*="grid-template-columns: 1fr 1.5fr"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns: minmax(0, 2fr) minmax(0, 3fr)"]{grid-template-columns:minmax(0,2fr) minmax(0,3fr)!important;font-size:14px!important}
+
+  /* Team: two portraits per row */
+  #team [style*="minmax(min(100%, 250px)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  #team article{border-radius:16px!important}
+  #team article [style*="left: 20px"]{left:12px!important;right:12px!important;bottom:12px!important}
+  #team article [style*="padding: 20px"]{padding:12px!important}
+  #team article h3,#team article [style*="font-size: 18px"],#team article [style*="font-size: 19px"],#team article [style*="font-size: 20px"]{font-size:15px!important;line-height:1.25!important}
+  #team article p,#team article [style*="font-size: 14px"]{font-size:12.5px!important}
+  #team article span[style*="display: inline-block"]{font-size:10.5px!important}
+
+  /* Ventures and service photo tiles: shorter */
+  .rf-tile{min-height:220px!important;grid-row:auto!important}
+  #ventures [style*="minmax(min(100%, 260px)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  #ventures .rf-tile{min-height:190px!important;border-radius:18px!important}
+  #ventures .rf-tile .tx{left:14px!important;right:14px!important;bottom:14px!important}
+  #ventures .rf-tile .tx > span:first-child{font-size:18px!important}
+
+  /* Footer: link groups two-up */
+  footer > div:first-child{gap:32px 20px!important}
+  footer > div:first-child > div:not(:first-child){flex:1 1 40%!important;min-width:0}
+  footer > div:first-child > div:last-child{flex-basis:100%!important;max-width:none!important}
+
+  /* Forms: 16px text stops iOS zooming on focus */
+  input,select,textarea{font-size:16px!important}
+  form{padding:22px!important}
+
+  /* Tables and wide content scroll inside their box */
+  table{display:block;overflow-x:auto}
+
+  /* Buttons sitting in a row wrap cleanly */
+  a[style*="border-radius: 999px"],.rf-split{white-space:normal}
+}
+
+@media (max-width: 380px){
+  #team [style*="minmax(min(100%, 250px)"]{gap:10px!important}
+}

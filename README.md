@@ -28,6 +28,17 @@ npx serve dist
 
 The enquiry form on `/contact/` uses Netlify Forms. Submissions appear in the Netlify dashboard under **Forms** and can be emailed to `info@cgsnigeria.com` from **Forms > Form notifications**.
 
+## Two design directions
+
+- `/` is the current design (Home refined).
+- `/editorial/` is the editorial direction (files `design/*Editorial.dc.html`, `"variant": "editorial"` in `pages.json`).
+
+When one is picked, point its pages at the root URLs in `pages.json` and remove the other.
+
+## Mobile
+
+`static/css/mobile.css` and `static/js/mobile.js` add the phone menu and small-screen layout fixes on top of the designs.
+
 ## Not live yet
 
 - The Projects page is hidden until there are projects to show.

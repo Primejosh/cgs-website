@@ -1,19 +1,153 @@
 {
   "description": "Century Global Synergy Pvt Ltd Nigeria builds affordable, quality homes for Nigerian families. Head office in Kaduna.",
   "pages": [
-    {"file": "HomeRefined.dc.html", "url": "/", "title": ""},
-    {"file": "Main.dc.html", "url": "/home-original/", "title": "Home (original design)"},
-    {"file": "About.dc.html", "url": "/about/", "title": "About us"},
-    {"file": "Services.dc.html", "url": "/services/", "title": "Services"},
-    {"file": "ServiceHousing.dc.html", "url": "/services/affordable-housing/", "title": "Affordable housing development"},
-    {"file": "ServiceRealEstate.dc.html", "url": "/services/real-estate/", "title": "Real estate development and sales"},
-    {"file": "ServiceConstruction.dc.html", "url": "/services/construction/", "title": "Construction and project management"},
-    {"file": "ServiceConsultancy.dc.html", "url": "/services/consultancy/", "title": "Property consultancy and partnerships"},
-    {"file": "HowWeWork.dc.html", "url": "/how-we-work/", "title": "How we work and payment plans"},
-    {"file": "Ventures.dc.html", "url": "/group-ventures/", "title": "Group ventures"},
-    {"file": "News.dc.html", "url": "/news/", "title": "News"},
-    {"file": "Careers.dc.html", "url": "/careers/", "title": "Careers"},
-    {"file": "Contact.dc.html", "url": "/contact/", "title": "Contact us"},
-    {"file": "FAQ.dc.html", "url": "/faq/", "title": "FAQ"}
+    {
+      "file": "HomeRefined.dc.html",
+      "url": "/",
+      "title": ""
+    },
+    {
+      "file": "Main.dc.html",
+      "url": "/home-original/",
+      "title": "Home (original design)"
+    },
+    {
+      "file": "About.dc.html",
+      "url": "/about/",
+      "title": "About us"
+    },
+    {
+      "file": "Services.dc.html",
+      "url": "/services/",
+      "title": "Services"
+    },
+    {
+      "file": "ServiceHousing.dc.html",
+      "url": "/services/affordable-housing/",
+      "title": "Affordable housing development"
+    },
+    {
+      "file": "ServiceRealEstate.dc.html",
+      "url": "/services/real-estate/",
+      "title": "Real estate development and sales"
+    },
+    {
+      "file": "ServiceConstruction.dc.html",
+      "url": "/services/construction/",
+      "title": "Construction and project management"
+    },
+    {
+      "file": "ServiceConsultancy.dc.html",
+      "url": "/services/consultancy/",
+      "title": "Property consultancy and partnerships"
+    },
+    {
+      "file": "HowWeWork.dc.html",
+      "url": "/how-we-work/",
+      "title": "How we work and payment plans"
+    },
+    {
+      "file": "Ventures.dc.html",
+      "url": "/group-ventures/",
+      "title": "Group ventures"
+    },
+    {
+      "file": "News.dc.html",
+      "url": "/news/",
+      "title": "News"
+    },
+    {
+      "file": "Careers.dc.html",
+      "url": "/careers/",
+      "title": "Careers"
+    },
+    {
+      "file": "Contact.dc.html",
+      "url": "/contact/",
+      "title": "Contact us"
+    },
+    {
+      "file": "FAQ.dc.html",
+      "url": "/faq/",
+      "title": "FAQ"
+    },
+    {
+      "file": "HomeEditorial.dc.html",
+      "url": "/editorial/",
+      "title": "",
+      "variant": "editorial"
+    },
+    {
+      "file": "AboutEditorial.dc.html",
+      "url": "/editorial/about/",
+      "title": "About us",
+      "variant": "editorial"
+    },
+    {
+      "file": "ServicesEditorial.dc.html",
+      "url": "/editorial/services/",
+      "title": "Services",
+      "variant": "editorial"
+    },
+    {
+      "file": "ServiceHousingEditorial.dc.html",
+      "url": "/editorial/services/affordable-housing/",
+      "title": "Affordable housing development",
+      "variant": "editorial"
+    },
+    {
+      "file": "ServiceRealEstateEditorial.dc.html",
+      "url": "/editorial/services/real-estate/",
+      "title": "Real estate development and sales",
+      "variant": "editorial"
+    },
+    {
+      "file": "ServiceConstructionEditorial.dc.html",
+      "url": "/editorial/services/construction/",
+      "title": "Construction and project management",
+      "variant": "editorial"
+    },
+    {
+      "file": "ServiceConsultancyEditorial.dc.html",
+      "url": "/editorial/services/consultancy/",
+      "title": "Property consultancy and partnerships",
+      "variant": "editorial"
+    },
+    {
+      "file": "HowWeWorkEditorial.dc.html",
+      "url": "/editorial/how-we-work/",
+      "title": "How we work and payment plans",
+      "variant": "editorial"
+    },
+    {
+      "file": "VenturesEditorial.dc.html",
+      "url": "/editorial/group-ventures/",
+      "title": "Group ventures",
+      "variant": "editorial"
+    },
+    {
+      "file": "NewsEditorial.dc.html",
+      "url": "/editorial/news/",
+      "title": "News",
+      "variant": "editorial"
+    },
+    {
+      "file": "CareersEditorial.dc.html",
+      "url": "/editorial/careers/",
+      "title": "Careers",
+      "variant": "editorial"
+    },
+    {
+      "file": "ContactEditorial.dc.html",
+      "url": "/editorial/contact/",
+      "title": "Contact us",
+      "variant": "editorial"
+    },
+    {
+      "file": "FAQEditorial.dc.html",
+      "url": "/editorial/faq/",
+      "title": "FAQ",
+      "variant": "editorial"
+    }
   ]
 }

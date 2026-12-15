@@ -30,7 +30,7 @@
 
   // Large desktop section padding (96-120px) eats a phone screen; trim it.
   function tightenSpacing() {
-    var els = document.querySelectorAll('section, section > div, footer > div');
+    var els = document.querySelectorAll('section, section > div, footer > div, .ed .wrap, .ed > div');
     els.forEach(function (el) {
       el.classList.remove('m-tight', 'm-tight-b');
       if (!mq.matches) return;

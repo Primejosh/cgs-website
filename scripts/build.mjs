@@ -96,7 +96,12 @@ function fixLinks(html) {
 // The contact form posts to Netlify Forms.
 function netlifyForm(html) {
   if (!html.includes('<form')) return html;
-  html = html.replace(/<form style=/, '<form name="enquiry" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" style=');
+  html = html.replace(/ onsubmit="return false"/, '');
+  html = html.replace(/<form /, '<form name="enquiry" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" ');
+  // editorial form fields are identified by id
+  for (const [id, name] of [['n', 'name'], ['p', 'phone'], ['e', 'email'], ['i', 'interest'], ['m', 'message']]) {
+    html = html.replace(new RegExp(`(<(?:input|select|textarea) id="${id}")`), `$1 name="${name}"`);
+  }
   html = html.replace(/(<form[^>]*>)/, '$1\n<input type="hidden" name="form-name" value="enquiry"><p hidden><label>Leave this empty <input name="bot-field"></label></p>');
   const names = [['Full name', 'name'], ['Phone number', 'phone'], ['Email address', 'email']];
   for (const [label, name] of names) {
@@ -134,7 +139,7 @@ for (const p of pages.pages) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 ${fixLinks(helmet).trim()}${mobileCss}
 </head>
-<body>
+<body${p.variant ? ` data-variant="${p.variant}"` : ''}>
 ${body}
 </body>
 </html>

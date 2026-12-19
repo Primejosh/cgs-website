@@ -61,12 +61,6 @@
       "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser."
     },
     {
-      "file": "News.dc.html",
-      "url": "/news/",
-      "title": "News",
-      "description": "News and updates from Century Global Synergy, including our housing projects in Abuja and Lagos."
-    },
-    {
       "file": "Careers.dc.html",
       "url": "/careers/",
       "title": "Careers",
@@ -146,13 +140,6 @@
       "title": "Group ventures",
       "variant": "editorial",
       "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser."
-    },
-    {
-      "file": "NewsEditorial.dc.html",
-      "url": "/editorial/news/",
-      "title": "News",
-      "variant": "editorial",
-      "description": "News and updates from Century Global Synergy, including our housing projects in Abuja and Lagos."
     },
     {
       "file": "CareersEditorial.dc.html",

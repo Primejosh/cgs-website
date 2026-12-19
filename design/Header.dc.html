@@ -54,7 +54,7 @@ class Component extends DCLogic {
 renderVals() {
 const active = this.props.active ?? 'home';
 const items = [
-['home','Home','Main.dc.html'],['about','About','About.dc.html'],['services','Services','Services.dc.html'],['news','News','News.dc.html'],['contact','Contact','Contact.dc.html']
+['home','Home','Main.dc.html'],['about','About','About.dc.html'],['services','Services','Services.dc.html'],['contact','Contact','Contact.dc.html']
 ];
 const parent = { process: 'services', ventures: 'about', careers: 'about', faq: 'contact' };
 const cur = parent[active] ?? active;

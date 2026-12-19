@@ -59,29 +59,20 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 @media (prefers-reduced-motion: reduce){.hs figure,.hs figure img{animation:none!important}.hs figure{opacity:0}.hs figure:first-child{opacity:1}}
 @media (max-width:720px){.hs figcaption{display:none}}
 
-/* about: spinning plant + jet take-off */
-.pl-stage{position:relative;width:100%;max-width:250px;margin:0 auto;perspective:900px;padding-top:10px}
-.pl-glow{position:absolute;left:50%;top:38%;width:120%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(200,224,0,.32) 0%,rgba(200,224,0,0) 62%);z-index:0}
-.pl-stage .pl-spin{position:relative;z-index:1;aspect-ratio:640/418;transform-style:preserve-3d;animation:pl-rot 16s linear infinite}
-.pl-stage .pl-spin img{animation:none;position:absolute;inset:0;width:100%;height:100%;backface-visibility:visible}
-.pl-stage .pl-spin img:nth-child(2){transform:rotateY(60deg)}
-.pl-stage .pl-spin img:nth-child(3){transform:rotateY(120deg)}
-.pl-stage .pl-pot{animation:none;position:relative;z-index:2;display:block;width:100%;margin-top:-1px}
-.pl-shadow{width:52%;height:16px;margin:-6px auto 0;border-radius:50%;background:radial-gradient(ellipse,rgba(11,27,51,.28),rgba(11,27,51,0) 70%)}
-@keyframes pl-rot{from{transform:rotateY(0deg)}to{transform:rotateY(360deg)}}
-.jt-card{position:relative;width:100%;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#5FA8E8 0%,#9CCBF2 55%,#E8F2FA 74%,#C9D6C2 74.5%,#9AAE8E 100%);box-shadow:0 24px 48px rgba(11,27,51,.18)}
-.jt-card .jt-cloud{position:absolute;border-radius:50%;background:#fff;filter:blur(10px);opacity:.85;animation:jt-drift 26s linear infinite}
-.jt-runway{position:absolute;left:-10%;right:-10%;bottom:0;height:26%;background:linear-gradient(180deg,#5E6672,#3E4652);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%)}
-.jt-runway::after{content:"";position:absolute;left:50%;top:6%;bottom:0;width:3%;translate:-50% 0;background:repeating-linear-gradient(180deg,#fff 0 10px,transparent 10px 22px);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);animation:jt-dash .6s linear infinite}
-.jt-card .jt-jet{position:absolute;left:8%;top:34%;width:84%;transform-origin:50% 50%;animation:jt-fly 9s cubic-bezier(.45,0,.35,1) infinite;filter:drop-shadow(0 10px 14px rgba(11,27,51,.25))}
-.jt-tag{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(11,27,51,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;font:600 12px/1 Inter,sans-serif}
-.jt-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:#C8E000}
-@keyframes jt-fly{0%{transform:translate(30%,62%) scale(.28) rotate(9deg);opacity:0}6%{opacity:1}28%{transform:translate(12%,58%) scale(.36) rotate(9deg)}48%{transform:translate(-6%,30%) scale(.55) rotate(0deg)}78%{transform:translate(-60%,-55%) scale(1) rotate(-3deg);opacity:1}88%{transform:translate(-90%,-90%) scale(1.2) rotate(-4deg);opacity:0}100%{transform:translate(-90%,-90%) scale(1.2);opacity:0}}
-@keyframes jt-drift{from{transform:translateX(-30%)}to{transform:translateX(160%)}}
-@keyframes jt-dash{to{background-position:0 22px}}
-@media (prefers-reduced-motion: reduce){.pl-stage .pl-spin,.jt-card .jt-cloud,.jt-runway::after{animation:none}.jt-card .jt-jet{animation:none;transform:translate(-10%,-6%) scale(.75)}}
-@media (max-width:720px){.pl-stage{max-width:200px}.jt-card{max-width:280px;margin:0 auto}}
+/* about: 3D plant + jet take-off */
+.pl-stage{position:relative;width:100%;max-width:300px;margin:0 auto}
+.pl-glow{position:absolute;left:50%;top:45%;width:115%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(200,224,0,.28) 0%,rgba(200,224,0,0) 62%);z-index:0}
+.pl-stage model-viewer{position:relative;z-index:1;display:block;width:100%;height:330px;background:transparent;--poster-color:transparent;--progress-bar-height:0px;height:370px}
+.jt-sky{position:relative;width:100%;height:340px}
+.jt-sky .jt-jet{position:absolute;left:4%;top:30%;width:92%;transform-origin:50% 50%;animation:jt-fly 9s cubic-bezier(.45,0,.35,1) infinite;filter:drop-shadow(0 18px 18px rgba(11,27,51,.22))}
+.jt-trail{position:absolute;right:2%;bottom:10%;width:70%;height:3px;border-radius:3px;background:linear-gradient(90deg,rgba(11,27,51,0),rgba(11,27,51,.12));transform:rotate(-28deg);transform-origin:right center;animation:jt-trail 9s ease-in-out infinite}
+@keyframes jt-fly{0%{transform:translate(34%,58%) scale(.3) rotate(8deg);opacity:0}8%{opacity:1}30%{transform:translate(18%,48%) scale(.42) rotate(6deg)}55%{transform:translate(-4%,8%) scale(.68) rotate(0deg)}80%{transform:translate(-34%,-46%) scale(1) rotate(-3deg);opacity:1}92%{transform:translate(-48%,-66%) scale(1.12) rotate(-4deg);opacity:0}100%{transform:translate(-48%,-66%) scale(1.12);opacity:0}}
+@keyframes jt-trail{0%,25%{opacity:0;scale:.2 1}55%{opacity:1;scale:1 1}90%,100%{opacity:0;scale:1 1}}
+@media (prefers-reduced-motion: reduce){.jt-sky .jt-jet{animation:none;transform:translate(-6%,-4%) scale(.8)}.jt-trail{animation:none;opacity:0}}
+@media (max-width:720px){.pl-stage model-viewer{height:260px}.jt-sky{height:240px;max-width:300px;margin:0 auto}}
 </style>
+<script type="module" src="/_blob/97c7df4a653e6a4ff4b245adbc8e0ed6"></script>
+<script>addEventListener("DOMContentLoaded",function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("model-viewer[auto-rotate]").forEach(function(m){m.removeAttribute("auto-rotate")})})</script>
 </helmet>
 <div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF; overflow-x: hidden">
 
@@ -125,8 +116,8 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 </div>
 
 <section id="about" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px">
-<div style="flex: 0 1 230px; min-width: 0; display: flex; flex-direction: column; justify-content: center">
-<div class="pl-stage" role="img" aria-label="A living green plant turning slowly"><div class="pl-glow"></div><div class="pl-spin"><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""></div><img class="pl-pot" src="/_blob/132055486741614746396311125dbb98" alt=""><div class="pl-shadow"></div></div>
+<div style="flex: 0 1 260px; min-width: 0; display: flex; flex-direction: column; justify-content: center">
+<div class="pl-stage"><div class="pl-glow"></div><model-viewer src="/_blob/6a9e15e47b9b25bde16bffe20c43dd0f" poster="/_blob/30c47007d43ebe74fa795f6a6c94d072" alt="A real potted plant turning slowly. Drag to spin it." auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" camera-controls disable-zoom disable-pan touch-action="pan-y" interaction-prompt="none" camera-orbit="20deg 75deg 105%" min-camera-orbit="auto 75deg auto" max-camera-orbit="auto 75deg auto" field-of-view="30deg" environment-image="neutral" exposure="1.05" shadow-intensity="1" shadow-softness="1" loading="lazy"></model-viewer></div>
 </div>
 <div style="flex: 1 1 560px; min-width: 0; max-width: 680px; text-align: center">
 <p style="margin: 0 0 16px; color: #005A8C; font-weight: 700; font-size: 14px">Welcome to Century Global Synergy Pvt Ltd Nigeria</p>
@@ -138,7 +129,7 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 </div>
 </div>
 <div style="flex: 0 1 250px; min-width: 0">
-<div class="jt-card" role="img" aria-label="A passenger jet taking off into a blue sky"><div class="jt-cloud" style="width:60%;height:14%;top:10%;left:0"></div><div class="jt-cloud" style="width:44%;height:10%;top:26%;left:-40%;animation-delay:-12s;opacity:.7"></div><div class="jt-runway"></div><img class="jt-jet" src="/_blob/b558895d347e0c20b354fa40e8dd382d" alt=""><span class="jt-tag">Aviation</span></div>
+<div class="jt-sky" role="img" aria-label="A passenger jet taking off"><div class="jt-trail"></div><img class="jt-jet" src="/_blob/b558895d347e0c20b354fa40e8dd382d" alt=""></div>
 </div>
 </section>
 

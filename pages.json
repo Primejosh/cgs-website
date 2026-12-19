@@ -4,7 +4,8 @@
     {
       "file": "HomeRefined.dc.html",
       "url": "/",
-      "title": ""
+      "title": "",
+      "description": "Century Global Synergy builds affordable, quality homes for Nigerian families, workers and communities, with flexible payment plans. Head office in Kaduna."
     },
     {
       "file": "Main.dc.html",
@@ -14,140 +15,165 @@
     {
       "file": "About.dc.html",
       "url": "/about/",
-      "title": "About us"
+      "title": "About us",
+      "description": "Century Global Synergy Pvt Ltd Nigeria (RC 1425824), incorporated in 2017 and based in Kaduna. Our story, vision, values and leadership team."
     },
     {
       "file": "Services.dc.html",
       "url": "/services/",
-      "title": "Services"
+      "title": "Services",
+      "description": "Affordable housing, real estate sales, smart homes, construction and project management, and property consultancy and partnerships."
     },
     {
       "file": "ServiceHousing.dc.html",
       "url": "/services/affordable-housing/",
-      "title": "Affordable housing development"
+      "title": "Affordable housing development",
+      "description": "Low-cost and medium-cost homes planned, built and handed over by our own team, with flexible payment plans."
     },
     {
       "file": "ServiceRealEstate.dc.html",
       "url": "/services/real-estate/",
-      "title": "Real estate development and sales"
+      "title": "Real estate development and sales",
+      "description": "Land, houses and estates for sale in Nigeria, with clear documentation and flexible payment plans."
     },
     {
       "file": "ServiceConstruction.dc.html",
       "url": "/services/construction/",
-      "title": "Construction and project management"
+      "title": "Construction and project management",
+      "description": "Building construction, renovation and infrastructure, planned and delivered on time by our project managers."
     },
     {
       "file": "ServiceConsultancy.dc.html",
       "url": "/services/consultancy/",
-      "title": "Property consultancy and partnerships"
+      "title": "Property consultancy and partnerships",
+      "description": "Housing schemes, cooperative housing, and government and private partnerships that put homes within reach of more Nigerians."
     },
     {
       "file": "HowWeWork.dc.html",
       "url": "/how-we-work/",
-      "title": "How we work and payment plans"
+      "title": "How we work and payment plans",
+      "description": "Our four-step process from consultation to handover, and payment plans: outright purchase, instalments, and cooperative and employer schemes."
     },
     {
       "file": "Ventures.dc.html",
       "url": "/group-ventures/",
-      "title": "Group ventures"
+      "title": "Group ventures",
+      "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser."
     },
     {
       "file": "News.dc.html",
       "url": "/news/",
-      "title": "News"
+      "title": "News",
+      "description": "News and updates from Century Global Synergy, including our housing projects in Abuja and Lagos."
     },
     {
       "file": "Careers.dc.html",
       "url": "/careers/",
-      "title": "Careers"
+      "title": "Careers",
+      "description": "Careers at Century Global Synergy. Join a Kaduna-based team delivering affordable, quality housing across Nigeria."
     },
     {
       "file": "Contact.dc.html",
       "url": "/contact/",
-      "title": "Contact us"
+      "title": "Contact us",
+      "description": "Contact Century Global Synergy: No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna. Call +234 803 458 5387 or email info@cgsnigeria.com."
     },
     {
       "file": "FAQ.dc.html",
       "url": "/faq/",
-      "title": "FAQ"
+      "title": "FAQ",
+      "description": "Answers about Century Global Synergy, buying a home, payment plans and partnerships."
     },
     {
       "file": "HomeEditorial.dc.html",
       "url": "/editorial/",
       "title": "",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Century Global Synergy builds affordable, quality homes for Nigerian families, workers and communities, with flexible payment plans. Head office in Kaduna."
     },
     {
       "file": "AboutEditorial.dc.html",
       "url": "/editorial/about/",
       "title": "About us",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Century Global Synergy Pvt Ltd Nigeria (RC 1425824), incorporated in 2017 and based in Kaduna. Our story, vision, values and leadership team."
     },
     {
       "file": "ServicesEditorial.dc.html",
       "url": "/editorial/services/",
       "title": "Services",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Affordable housing, real estate sales, smart homes, construction and project management, and property consultancy and partnerships."
     },
     {
       "file": "ServiceHousingEditorial.dc.html",
       "url": "/editorial/services/affordable-housing/",
       "title": "Affordable housing development",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Low-cost and medium-cost homes planned, built and handed over by our own team, with flexible payment plans."
     },
     {
       "file": "ServiceRealEstateEditorial.dc.html",
       "url": "/editorial/services/real-estate/",
       "title": "Real estate development and sales",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Land, houses and estates for sale in Nigeria, with clear documentation and flexible payment plans."
     },
     {
       "file": "ServiceConstructionEditorial.dc.html",
       "url": "/editorial/services/construction/",
       "title": "Construction and project management",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Building construction, renovation and infrastructure, planned and delivered on time by our project managers."
     },
     {
       "file": "ServiceConsultancyEditorial.dc.html",
       "url": "/editorial/services/consultancy/",
       "title": "Property consultancy and partnerships",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Housing schemes, cooperative housing, and government and private partnerships that put homes within reach of more Nigerians."
     },
     {
       "file": "HowWeWorkEditorial.dc.html",
       "url": "/editorial/how-we-work/",
       "title": "How we work and payment plans",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Our four-step process from consultation to handover, and payment plans: outright purchase, instalments, and cooperative and employer schemes."
     },
     {
       "file": "VenturesEditorial.dc.html",
       "url": "/editorial/group-ventures/",
       "title": "Group ventures",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser."
     },
     {
       "file": "NewsEditorial.dc.html",
       "url": "/editorial/news/",
       "title": "News",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "News and updates from Century Global Synergy, including our housing projects in Abuja and Lagos."
     },
     {
       "file": "CareersEditorial.dc.html",
       "url": "/editorial/careers/",
       "title": "Careers",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Careers at Century Global Synergy. Join a Kaduna-based team delivering affordable, quality housing across Nigeria."
     },
     {
       "file": "ContactEditorial.dc.html",
       "url": "/editorial/contact/",
       "title": "Contact us",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Contact Century Global Synergy: No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna. Call +234 803 458 5387 or email info@cgsnigeria.com."
     },
     {
       "file": "FAQEditorial.dc.html",
       "url": "/editorial/faq/",
       "title": "FAQ",
-      "variant": "editorial"
+      "variant": "editorial",
+      "description": "Answers about Century Global Synergy, buying a home, payment plans and partnerships."
     }
   ]
 }

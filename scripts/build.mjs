@@ -134,6 +134,12 @@ for (const p of pages.pages) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pageTitle)}</title>
 <meta name="description" content="${esc(p.description || pages.description)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Century Global Synergy">
+<meta property="og:title" content="${esc(pageTitle)}">
+<meta property="og:description" content="${esc(p.description || pages.description)}">
+<meta property="og:image" content="/assets/estate-aerial.jpg">
+<meta name="theme-color" content="#0B1B33">
 <link rel="icon" type="image/png" href="/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

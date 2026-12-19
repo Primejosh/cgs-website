@@ -73,12 +73,29 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 .rf-ring{position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:34px solid rgba(255,255,255,.22);pointer-events:none}
 .rf-card{background:#FFFFFF;border-radius:28px;padding:30px;box-shadow:0 20px 50px rgba(11,27,51,.07)}
 .rf-tag{display:inline-block;padding:6px 11px;border-radius:999px;border:1px solid #DDE4EC;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0B1B33;background:#F6F8EF}
+
+.hs{position:absolute;inset:0;overflow:hidden}
+.hs figure{position:absolute;inset:0;margin:0;opacity:0;animation:hs-fade 30s linear infinite both}
+.hs figure:first-child{opacity:1}
+.hs figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;animation:hs-zoom 30s linear infinite both}
+.hs figcaption{position:absolute;right:40px;top:var(--hs-top,auto);bottom:var(--hs-cap,96px);z-index:3;display:flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;background:rgba(11,27,51,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 13px/1 Inter,sans-serif;letter-spacing:.04em}
+.hs figcaption::before{content:"";width:8px;height:8px;border-radius:50%;background:#C8E000}
+.hs figure:nth-child(1),.hs figure:nth-child(1) img{animation-delay:-1s}
+.hs figure:nth-child(2),.hs figure:nth-child(2) img{animation-delay:5s}
+.hs figure:nth-child(3),.hs figure:nth-child(3) img{animation-delay:11s}
+.hs figure:nth-child(4),.hs figure:nth-child(4) img{animation-delay:17s}
+.hs figure:nth-child(5),.hs figure:nth-child(5) img{animation-delay:23s}
+
+@keyframes hs-fade{0%{opacity:0}5.00%{opacity:1}20.00%{opacity:1}25.00%{opacity:0}100%{opacity:0}}
+@keyframes hs-zoom{0%{transform:scale(1)}25.00%{transform:scale(1.08)}100%{transform:scale(1.08)}}
+@media (prefers-reduced-motion: reduce){.hs figure,.hs figure img{animation:none!important}.hs figure{opacity:0}.hs figure:first-child{opacity:1}}
+@media (max-width:720px){.hs figcaption{display:none}}
 </style>
 </helmet>
 <div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF; overflow-x: hidden">
 
 <section id="top" style="position: relative; min-height: 860px; display: flex; flex-direction: column; color: #FFFFFF; overflow: hidden">
-<img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="Modern family home lit up at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div class="hs" style="--hs-cap:auto;--hs-top:104px" aria-label="Our work: housing, infrastructure, aviation, construction and smart homes"><figure><img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="Modern family home lit up at dusk" fetchpriority="high"><figcaption>Affordable housing</figcaption></figure><figure><img src="/_blob/62773c7395cc6487c45fb082c0ff8e98" alt="Aerial view of a long bridge over the Lagos lagoon" loading="lazy"><figcaption>Infrastructure</figcaption></figure><figure><img src="/_blob/25bf73f42ebf00cfc2c229ed0c6bf444" alt="Passenger jet in flight" loading="lazy"><figcaption>Aviation</figcaption></figure><figure><img src="/_blob/c9a16b40b89cfc5ea7f008391b1d4c0a" alt="Tower cranes over a building under construction" loading="lazy"><figcaption>Construction</figcaption></figure><figure><img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt="Modern smart home with a pool" loading="lazy"><figcaption>Smart homes</figcaption></figure></div>
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,14,30,.55) 0%, rgba(5,14,30,.15) 35%, rgba(5,14,30,.85) 100%), linear-gradient(90deg, rgba(5,14,30,.6) 0%, rgba(5,14,30,0) 60%)"></div>
 <header style="position: relative; max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; width: 100%; box-sizing: border-box; padding-top: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><img src="/_blob/9d1fd2304f8ae41e5193a42ed9c84f64" alt="Century Global Synergy logo" style="height: 36px; width: auto"><span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 17px; line-height: 1.05">Century Global<br>Synergy</span></a>

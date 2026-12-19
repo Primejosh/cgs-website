@@ -103,7 +103,24 @@ body{margin:0;background:var(--paper)}
   .ed .svc{animation:ed-fade linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
  }
 }
-</style>
+
+.hs{position:absolute;inset:0;overflow:hidden}
+.hs figure{position:absolute;inset:0;margin:0;opacity:0;animation:hs-fade 30s linear infinite both}
+.hs figure:first-child{opacity:1}
+.hs figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;animation:hs-zoom 30s linear infinite both}
+.hs figcaption{position:absolute;right:40px;top:var(--hs-top,auto);bottom:var(--hs-cap,96px);z-index:3;display:flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;background:rgba(11,27,51,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 13px/1 Inter,sans-serif;letter-spacing:.04em}
+.hs figcaption::before{content:"";width:8px;height:8px;border-radius:50%;background:#C8E000}
+.hs figure:nth-child(1),.hs figure:nth-child(1) img{animation-delay:-1s}
+.hs figure:nth-child(2),.hs figure:nth-child(2) img{animation-delay:5s}
+.hs figure:nth-child(3),.hs figure:nth-child(3) img{animation-delay:11s}
+.hs figure:nth-child(4),.hs figure:nth-child(4) img{animation-delay:17s}
+.hs figure:nth-child(5),.hs figure:nth-child(5) img{animation-delay:23s}
+
+@keyframes hs-fade{0%{opacity:0}5.00%{opacity:1}20.00%{opacity:1}25.00%{opacity:0}100%{opacity:0}}
+@keyframes hs-zoom{0%{transform:scale(1)}25.00%{transform:scale(1.08)}100%{transform:scale(1.08)}}
+@media (prefers-reduced-motion: reduce){.hs figure,.hs figure img{animation:none!important}.hs figure{opacity:0}.hs figure:first-child{opacity:1}}
+@media (max-width:720px){.hs figcaption{display:none}}
+.ed .hero-img .hs img{animation:hs-zoom 30s linear infinite both}.ed .hero-img .hs figure:nth-child(1) img{animation-delay:-1s}.ed .hero-img .hs figure:nth-child(2) img{animation-delay:5s}.ed .hero-img .hs figure:nth-child(3) img{animation-delay:11s}.ed .hero-img .hs figure:nth-child(4) img{animation-delay:17s}.ed .hero-img .hs figure:nth-child(5) img{animation-delay:23s}</style>
 </helmet>
 <div class="ed">
 
@@ -126,8 +143,8 @@ body{margin:0;background:var(--paper)}
 <div style="display:flex;gap:14px;align-items:center"><a class="btn" href="ContactEditorial.dc.html">Find your home <span class="arrow">→</span></a></div>
 </div>
 </section>
-<div class="hero-img" style="height:720px;overflow:hidden;margin:0 40px;border-radius:2px">
-<img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="Modern family home lit up at dusk" style="width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block">
+<div class="hero-img" style="height:720px;overflow:hidden;margin:0 40px;border-radius:2px;position:relative">
+<div class="hs" style="--hs-cap:28px" aria-label="Our work: housing, infrastructure, aviation, construction and smart homes"><figure><img src="/_blob/55f2fd2442e99fbdff4f9116ad0b292c" alt="Modern family home lit up at dusk" fetchpriority="high"><figcaption>Affordable housing</figcaption></figure><figure><img src="/_blob/62773c7395cc6487c45fb082c0ff8e98" alt="Aerial view of a long bridge over the Lagos lagoon" loading="lazy"><figcaption>Infrastructure</figcaption></figure><figure><img src="/_blob/25bf73f42ebf00cfc2c229ed0c6bf444" alt="Passenger jet in flight" loading="lazy"><figcaption>Aviation</figcaption></figure><figure><img src="/_blob/c9a16b40b89cfc5ea7f008391b1d4c0a" alt="Tower cranes over a building under construction" loading="lazy"><figcaption>Construction</figcaption></figure><figure><img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" alt="Modern smart home with a pool" loading="lazy"><figcaption>Smart homes</figcaption></figure></div>
 </div>
 
 <section class="wrap" style="padding-top:150px;padding-bottom:140px;display:grid;grid-template-columns:240px 1fr;gap:56px">

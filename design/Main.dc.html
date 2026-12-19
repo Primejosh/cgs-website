@@ -58,6 +58,29 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 @keyframes hs-zoom{0%{transform:scale(1)}25.00%{transform:scale(1.08)}100%{transform:scale(1.08)}}
 @media (prefers-reduced-motion: reduce){.hs figure,.hs figure img{animation:none!important}.hs figure{opacity:0}.hs figure:first-child{opacity:1}}
 @media (max-width:720px){.hs figcaption{display:none}}
+
+/* about: spinning plant + jet take-off */
+.pl-stage{position:relative;width:100%;max-width:250px;margin:0 auto;perspective:900px;padding-top:10px}
+.pl-glow{position:absolute;left:50%;top:38%;width:120%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(200,224,0,.32) 0%,rgba(200,224,0,0) 62%);z-index:0}
+.pl-stage .pl-spin{position:relative;z-index:1;aspect-ratio:640/418;transform-style:preserve-3d;animation:pl-rot 16s linear infinite}
+.pl-stage .pl-spin img{animation:none;position:absolute;inset:0;width:100%;height:100%;backface-visibility:visible}
+.pl-stage .pl-spin img:nth-child(2){transform:rotateY(60deg)}
+.pl-stage .pl-spin img:nth-child(3){transform:rotateY(120deg)}
+.pl-stage .pl-pot{animation:none;position:relative;z-index:2;display:block;width:100%;margin-top:-1px}
+.pl-shadow{width:52%;height:16px;margin:-6px auto 0;border-radius:50%;background:radial-gradient(ellipse,rgba(11,27,51,.28),rgba(11,27,51,0) 70%)}
+@keyframes pl-rot{from{transform:rotateY(0deg)}to{transform:rotateY(360deg)}}
+.jt-card{position:relative;width:100%;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#5FA8E8 0%,#9CCBF2 55%,#E8F2FA 74%,#C9D6C2 74.5%,#9AAE8E 100%);box-shadow:0 24px 48px rgba(11,27,51,.18)}
+.jt-card .jt-cloud{position:absolute;border-radius:50%;background:#fff;filter:blur(10px);opacity:.85;animation:jt-drift 26s linear infinite}
+.jt-runway{position:absolute;left:-10%;right:-10%;bottom:0;height:26%;background:linear-gradient(180deg,#5E6672,#3E4652);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%)}
+.jt-runway::after{content:"";position:absolute;left:50%;top:6%;bottom:0;width:3%;translate:-50% 0;background:repeating-linear-gradient(180deg,#fff 0 10px,transparent 10px 22px);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);animation:jt-dash .6s linear infinite}
+.jt-card .jt-jet{position:absolute;left:8%;top:34%;width:84%;transform-origin:50% 50%;animation:jt-fly 9s cubic-bezier(.45,0,.35,1) infinite;filter:drop-shadow(0 10px 14px rgba(11,27,51,.25))}
+.jt-tag{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(11,27,51,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;font:600 12px/1 Inter,sans-serif}
+.jt-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:#C8E000}
+@keyframes jt-fly{0%{transform:translate(30%,62%) scale(.28) rotate(9deg);opacity:0}6%{opacity:1}28%{transform:translate(12%,58%) scale(.36) rotate(9deg)}48%{transform:translate(-6%,30%) scale(.55) rotate(0deg)}78%{transform:translate(-60%,-55%) scale(1) rotate(-3deg);opacity:1}88%{transform:translate(-90%,-90%) scale(1.2) rotate(-4deg);opacity:0}100%{transform:translate(-90%,-90%) scale(1.2);opacity:0}}
+@keyframes jt-drift{from{transform:translateX(-30%)}to{transform:translateX(160%)}}
+@keyframes jt-dash{to{background-position:0 22px}}
+@media (prefers-reduced-motion: reduce){.pl-stage .pl-spin,.jt-card .jt-cloud,.jt-runway::after{animation:none}.jt-card .jt-jet{animation:none;transform:translate(-10%,-6%) scale(.75)}}
+@media (max-width:720px){.pl-stage{max-width:200px}.jt-card{max-width:280px;margin:0 auto}}
 </style>
 </helmet>
 <div style="font-family: Inter, sans-serif; color: #0B1B33; background: #FFFFFF; overflow-x: hidden">
@@ -102,8 +125,8 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 </div>
 
 <section id="about" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px">
-<div style="flex: 0 1 190px; display: flex; flex-direction: column; justify-content: flex-end; min-height: 300px">
-<img src="/_blob/7730e2d13380a2974e83036a580366ae" class="cgs-float" alt="Aerial view of a planned housing estate" style="animation-delay: 0s; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px">
+<div style="flex: 0 1 230px; min-width: 0; display: flex; flex-direction: column; justify-content: center">
+<div class="pl-stage" role="img" aria-label="A living green plant turning slowly"><div class="pl-glow"></div><div class="pl-spin"><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""><img src="/_blob/499e5f3bb355c1fa0002d68ee5745884" alt=""></div><img class="pl-pot" src="/_blob/132055486741614746396311125dbb98" alt=""><div class="pl-shadow"></div></div>
 </div>
 <div style="flex: 1 1 560px; min-width: 0; max-width: 680px; text-align: center">
 <p style="margin: 0 0 16px; color: #005A8C; font-weight: 700; font-size: 14px">Welcome to Century Global Synergy Pvt Ltd Nigeria</p>
@@ -114,9 +137,8 @@ details[open] .cgs-plus{transform:rotate(45deg)}
 <div><div style="font-family: Archivo, sans-serif; font-size: 44px; font-weight: 800; color: #005A8C">Kaduna</div><div style="font-size: 14px; color: #4A5B70">Head office, serving all Nigeria</div></div>
 </div>
 </div>
-<div style="flex: 0 1 220px; display: flex; flex-direction: column; gap: 20px">
-<img src="/_blob/63912dfb6ec2ab3a2695464d00887b99" class="cgs-float" alt="Modern white smart home" style="animation-delay: -2s; width: 72%; align-self: flex-end; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px">
-<img src="/_blob/6790d58b572795c836e893b284b00f0c" class="cgs-float" alt="Row of matching family homes" style="animation-delay: -4s; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px">
+<div style="flex: 0 1 250px; min-width: 0">
+<div class="jt-card" role="img" aria-label="A passenger jet taking off into a blue sky"><div class="jt-cloud" style="width:60%;height:14%;top:10%;left:0"></div><div class="jt-cloud" style="width:44%;height:10%;top:26%;left:-40%;animation-delay:-12s;opacity:.7"></div><div class="jt-runway"></div><img class="jt-jet" src="/_blob/b558895d347e0c20b354fa40e8dd382d" alt=""><span class="jt-tag">Aviation</span></div>
 </div>
 </section>
 

@@ -110,5 +110,7 @@
   [data-variant=editorial] header.m-open > a[href*="contact"]{justify-content:flex-start;background:none;padding:10px 4px}
 
   [data-variant=editorial] .ed [style*="grid-template-columns:"] > *{min-width:0;overflow-wrap:anywhere}
+  /* Big serif figures in two-up stat grids would otherwise break mid-word */
+  [data-variant=editorial] .ed [style*="grid-template-columns:repeat(4,1fr)"]:not(.team-c) .serif{font-size:32px!important;overflow-wrap:normal!important}
   [data-variant=editorial] form{padding:24px!important;gap:22px!important}
 }

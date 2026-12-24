@@ -1,4 +1,5 @@
 {
+  "siteUrl": "https://cgs.com.ng",
   "description": "Century Global Synergy Pvt Ltd Nigeria builds affordable, quality homes for Nigerian families. Head office in Kaduna.",
   "pages": [
     {
@@ -10,7 +11,8 @@
     {
       "file": "Main.dc.html",
       "url": "/home-original/",
-      "title": "Home (original design)"
+      "title": "Home (original design)",
+      "index": false
     },
     {
       "file": "About.dc.html",
@@ -83,84 +85,96 @@
       "url": "/editorial/",
       "title": "",
       "variant": "editorial",
-      "description": "Century Global Synergy builds affordable, quality homes for Nigerian families, workers and communities, with flexible payment plans. Head office in Kaduna."
+      "description": "Century Global Synergy builds affordable, quality homes for Nigerian families, workers and communities, with flexible payment plans. Head office in Kaduna.",
+      "index": false
     },
     {
       "file": "AboutEditorial.dc.html",
       "url": "/editorial/about/",
       "title": "About us",
       "variant": "editorial",
-      "description": "Century Global Synergy Pvt Ltd Nigeria (RC 1425824), based in Kaduna. Our story, vision, values and leadership team."
+      "description": "Century Global Synergy Pvt Ltd Nigeria (RC 1425824), based in Kaduna. Our story, vision, values and leadership team.",
+      "index": false
     },
     {
       "file": "ServicesEditorial.dc.html",
       "url": "/editorial/services/",
       "title": "Services",
       "variant": "editorial",
-      "description": "Affordable housing, real estate sales, smart homes, construction and project management, and property consultancy and partnerships."
+      "description": "Affordable housing, real estate sales, smart homes, construction and project management, and property consultancy and partnerships.",
+      "index": false
     },
     {
       "file": "ServiceHousingEditorial.dc.html",
       "url": "/editorial/services/affordable-housing/",
       "title": "Affordable housing development",
       "variant": "editorial",
-      "description": "Low-cost and medium-cost homes planned, built and handed over by our own team, with flexible payment plans."
+      "description": "Low-cost and medium-cost homes planned, built and handed over by our own team, with flexible payment plans.",
+      "index": false
     },
     {
       "file": "ServiceRealEstateEditorial.dc.html",
       "url": "/editorial/services/real-estate/",
       "title": "Real estate development and sales",
       "variant": "editorial",
-      "description": "Land, houses and estates for sale in Nigeria, with clear documentation and flexible payment plans."
+      "description": "Land, houses and estates for sale in Nigeria, with clear documentation and flexible payment plans.",
+      "index": false
     },
     {
       "file": "ServiceConstructionEditorial.dc.html",
       "url": "/editorial/services/construction/",
       "title": "Construction and project management",
       "variant": "editorial",
-      "description": "Building construction, renovation and infrastructure, planned and delivered on time by our project managers."
+      "description": "Building construction, renovation and infrastructure, planned and delivered on time by our project managers.",
+      "index": false
     },
     {
       "file": "ServiceConsultancyEditorial.dc.html",
       "url": "/editorial/services/consultancy/",
       "title": "Property consultancy and partnerships",
       "variant": "editorial",
-      "description": "Housing schemes, cooperative housing, and government and private partnerships that put homes within reach of more Nigerians."
+      "description": "Housing schemes, cooperative housing, and government and private partnerships that put homes within reach of more Nigerians.",
+      "index": false
     },
     {
       "file": "HowWeWorkEditorial.dc.html",
       "url": "/editorial/how-we-work/",
       "title": "How we work and payment plans",
       "variant": "editorial",
-      "description": "Our four-step process from consultation to handover, and payment plans: outright purchase, instalments, and cooperative and employer schemes."
+      "description": "Our four-step process from consultation to handover, and payment plans: outright purchase, instalments, and cooperative and employer schemes.",
+      "index": false
     },
     {
       "file": "VenturesEditorial.dc.html",
       "url": "/editorial/group-ventures/",
       "title": "Group ventures",
       "variant": "editorial",
-      "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser."
+      "description": "Beyond housing, the Century Global Synergy group looks to aviation, fibre telecoms, renewable energy and fertiliser.",
+      "index": false
     },
     {
       "file": "CareersEditorial.dc.html",
       "url": "/editorial/careers/",
       "title": "Careers",
       "variant": "editorial",
-      "description": "Careers at Century Global Synergy. Join a Kaduna-based team delivering affordable, quality housing across Nigeria."
+      "description": "Careers at Century Global Synergy. Join a Kaduna-based team delivering affordable, quality housing across Nigeria.",
+      "index": false
     },
     {
       "file": "ContactEditorial.dc.html",
       "url": "/editorial/contact/",
       "title": "Contact us",
       "variant": "editorial",
-      "description": "Contact Century Global Synergy: No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna. Call +234 803 458 5387 or email info@cgsnigeria.com."
+      "description": "Contact Century Global Synergy: No 15 Mohammed Yusuf Lere Drive, Ungwan Rimi, Kaduna. Call +234 803 458 5387 or email info@cgsnigeria.com.",
+      "index": false
     },
     {
       "file": "FAQEditorial.dc.html",
       "url": "/editorial/faq/",
       "title": "FAQ",
       "variant": "editorial",
-      "description": "Answers about Century Global Synergy, buying a home, payment plans and partnerships."
+      "description": "Answers about Century Global Synergy, buying a home, payment plans and partnerships.",
+      "index": false
     }
   ]
 }

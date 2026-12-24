@@ -28,6 +28,12 @@ npx serve dist
 
 The enquiry form on `/contact/` uses Netlify Forms. Submissions appear in the Netlify dashboard under **Forms** and can be emailed to `info@cgsnigeria.com` from **Forms > Form notifications**.
 
+## Domain and search
+
+- `siteUrl` in `pages.json` (https://cgs.com.ng) is the main address. Every page gets a canonical link, `og:url` and an absolute `og:image` built from it, and the build writes `sitemap.xml` and `robots.txt`.
+- Pages with `"index": false` (the editorial set and `/home-original/`) are marked noindex and left out of the sitemap until a design is picked.
+- The Netlify address keeps working; canonical links tell search engines to use cgs.com.ng.
+
 ## Two design directions
 
 - `/` is the current design (Home refined).

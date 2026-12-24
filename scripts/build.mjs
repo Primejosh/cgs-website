@@ -9,6 +9,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const designDir = path.join(root, 'design');
 const dist = path.join(root, 'dist');
 const pages = JSON.parse(fs.readFileSync(path.join(root, 'pages.json'), 'utf8'));
+const siteUrl = (pages.siteUrl || '').replace(/\/$/, '');
 const blobs = JSON.parse(fs.readFileSync(path.join(designDir, 'blobs.json'), 'utf8'));
 
 // design file -> public URL
@@ -124,6 +125,7 @@ fs.mkdirSync(dist, { recursive: true });
 
 for (const p of pages.pages) {
   const { title, helmet } = parse(p.file);
+  const canonical = siteUrl + p.url;
   let body = fixLinks(render(p.file));
   body = netlifyForm(body);
   const pageTitle = p.title ? `${p.title} | Century Global Synergy` : 'Century Global Synergy | Affordable housing in Nigeria';
@@ -134,11 +136,14 @@ for (const p of pages.pages) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pageTitle)}</title>
 <meta name="description" content="${esc(p.description || pages.description)}">
-<meta property="og:type" content="website">
+<link rel="canonical" href="${canonical}">
+${p.index === false ? '<meta name="robots" content="noindex, follow">\n' : ''}<meta property="og:type" content="website">
+<meta property="og:url" content="${canonical}">
 <meta property="og:site_name" content="Century Global Synergy">
 <meta property="og:title" content="${esc(pageTitle)}">
 <meta property="og:description" content="${esc(p.description || pages.description)}">
-<meta property="og:image" content="/assets/estate-aerial.jpg">
+<meta property="og:image" content="${siteUrl}/assets/estate-aerial.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1B33">
 <link rel="icon" type="image/png" href="/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,4 +163,17 @@ ${body}
 
 fs.cpSync(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
 fs.cpSync(path.join(root, 'static'), dist, { recursive: true });
+// sitemap.xml and robots.txt for the main address
+const sitemapUrls = pages.pages.filter((p) => p.index !== false).map((p) => `  <url><loc>${siteUrl}${p.url}</loc></url>`);
+fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapUrls.join('\n')}
+</urlset>
+`);
+fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *
+Allow: /
+Disallow: /thanks/
+
+Sitemap: ${siteUrl}/sitemap.xml
+`);
 console.log('Built dist/');
